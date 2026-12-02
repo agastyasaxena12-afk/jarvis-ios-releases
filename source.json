@@ -15,6 +15,16 @@
       "tintColor": "#00E5FF",
       "versions": [
         {
+          "version": "2.4.2",
+          "buildVersion": "11",
+          "date": "2026-12-02T17:28:43Z",
+          "localizedDescription": "v2.4.2: Switched Floating Arc Reactor to native AVPlayerLayer PiP with bundled 30fps H.264+AAC loop mounted visibly in top dock — floats reliably in-app and over every other iPhone app.",
+          "downloadURL": "https://github.com/agastyasaxena12-afk/jarvis-ios-releases/releases/download/v2.4.2-b11/JARVIS.ipa",
+          "size": 1128232,
+          "sha256": "b1a6a1160ed83cb4517b18a59982e743df5d3962e6e0dd8e2a00877466e9d2a4",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.4.1",
           "buildVersion": "10",
           "date": "2026-12-02T17:14:21Z",
@@ -111,11 +121,11 @@
           "NSSpeechRecognitionUsageDescription": "J.A.R.V.I.S. transcribes your voice commands on-device."
         }
       },
-      "version": "2.4.1",
-      "versionDate": "2026-12-02T17:14:21Z",
-      "versionDescription": "v2.4.1: Fixed Floating Picture-in-Picture Arc Reactor over other apps (added CMTimebase, DisplayImmediately frames, infinite playback range, full-opacity window-attached layer host, and automatic float on app switch).",
-      "downloadURL": "https://github.com/agastyasaxena12-afk/jarvis-ios-releases/releases/download/v2.4.1-b10/JARVIS.ipa",
-      "size": 927935
+      "version": "2.4.2",
+      "versionDate": "2026-12-02T17:28:43Z",
+      "versionDescription": "v2.4.2: Switched Floating Arc Reactor to native AVPlayerLayer PiP with bundled 30fps H.264+AAC loop mounted visibly in top dock — floats reliably in-app and over every other iPhone app.",
+      "downloadURL": "https://github.com/agastyasaxena12-afk/jarvis-ios-releases/releases/download/v2.4.2-b11/JARVIS.ipa",
+      "size": 1128232
     }
   ],
   "news": []
