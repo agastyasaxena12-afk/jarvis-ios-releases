@@ -15,6 +15,16 @@
       "tintColor": "#00E5FF",
       "versions": [
         {
+          "version": "2.2.0",
+          "buildVersion": "7",
+          "date": "2026-12-02T16:22:09Z",
+          "localizedDescription": "v2.2.0: Exact PC-style Holographic Square Arc-Reactor Popup gliding from top-center, Floating Picture-in-Picture (PiP) Arc Reactor over other apps, and Back-Tap / Siri Top System Arc Reactor Popup card.",
+          "downloadURL": "https://github.com/agastyasaxena12-afk/jarvis-ios-releases/releases/download/v2.2.0-b7/JARVIS.ipa",
+          "size": 874722,
+          "sha256": "860595784c4e0d5ad3a267acd3ff2e95e2fe50a3e9ad04a6bca2355e79cf9620",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.1.0",
           "buildVersion": "6",
           "date": "2026-12-02T16:07:12Z",
@@ -71,11 +81,11 @@
           "NSSpeechRecognitionUsageDescription": "J.A.R.V.I.S. transcribes your voice commands on-device."
         }
       },
-      "version": "2.1.0",
-      "versionDate": "2026-12-02T16:07:12Z",
-      "versionDescription": "v2.1.0: Top Floating Arc Reactor HUD Popup (PC & Vision TV style), Bonjour zero-config PC discovery, persistent chat history, haptics, Quick iPhone Controls tab, Apple Calendar/Reminders sync to PC & Fire TV, and Stark Handoff.",
-      "downloadURL": "https://github.com/agastyasaxena12-afk/jarvis-ios-releases/releases/download/v2.1.0-b6/JARVIS.ipa",
-      "size": 828623
+      "version": "2.2.0",
+      "versionDate": "2026-12-02T16:22:09Z",
+      "versionDescription": "v2.2.0: Exact PC-style Holographic Square Arc-Reactor Popup gliding from top-center, Floating Picture-in-Picture (PiP) Arc Reactor over other apps, and Back-Tap / Siri Top System Arc Reactor Popup card.",
+      "downloadURL": "https://github.com/agastyasaxena12-afk/jarvis-ios-releases/releases/download/v2.2.0-b7/JARVIS.ipa",
+      "size": 874722
     }
   ],
   "news": []
