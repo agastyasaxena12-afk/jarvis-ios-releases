@@ -9,11 +9,21 @@
       "name": "J.A.R.V.I.S.",
       "bundleIdentifier": "com.agastya.jarvis",
       "developerName": "Agastya",
-      "subtitle": "Neural British Voice • Gemini 4 Hydrogen • PC & Vision TV Sync",
+      "subtitle": "Neural Voice • Gemini 4 Hydrogen Vision • Calendar, GPS, Hands-Free & PC/TV Sync",
       "localizedDescription": "Native J.A.R.V.I.S. assistant for iPhone with neural British voice (en-GB-RyanNeural), Gemini 4 Hydrogen brain, and automatic PC & Vision TV sync.",
       "iconURL": "https://raw.githubusercontent.com/agastyasaxena12-afk/jarvis-ios-releases/main/icon.png",
       "tintColor": "#00E5FF",
       "versions": [
+        {
+          "version": "2.0.0",
+          "buildVersion": "5",
+          "date": "2026-12-02T15:48:33Z",
+          "localizedDescription": "v2.0.0: Camera & Photo Vision (Gemini 4 Hydrogen), Live Web Search on 5G, GPS Location/Weather/Maps, Hands-Free Continuous Mode, Siri & Back-Tap Instant Listen, Flashlight/Battery/Music/Timers, Apple Calendar/Reminders/Contacts, and In-App SideStore Update Checker.",
+          "downloadURL": "https://github.com/agastyasaxena12-afk/jarvis-ios-releases/releases/download/v2.0.0-b5/JARVIS.ipa",
+          "size": 799345,
+          "sha256": "b8d2cf6f23342402eb3caadd4603910a9f6a23216c287a7836a511809dec3ccc",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "1.3.0",
           "buildVersion": "4",
@@ -37,16 +47,25 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSMicrophoneUsageDescription": "J.A.R.V.I.S. uses your microphone to hear your voice commands.",
-          "NSSpeechRecognitionUsageDescription": "J.A.R.V.I.S. transcribes your voice commands on-device.",
-          "NSLocalNetworkUsageDescription": "J.A.R.V.I.S. connects to your PC workstation and Vision TV on your home Wi-Fi.",
-          "NSCalendarsUsageDescription": "J.A.R.V.I.S. reads and schedules events in your Apple Calendar.",
+          "NSAppleMusicUsageDescription": "J.A.R.V.I.S. controls Apple Music playback and checks what song is currently playing.",
           "NSCalendarsFullAccessUsageDescription": "J.A.R.V.I.S. reads and schedules events in your Apple Calendar.",
-          "NSRemindersUsageDescription": "J.A.R.V.I.S. reads and creates tasks in your Apple Reminders.",
+          "NSCalendarsUsageDescription": "J.A.R.V.I.S. reads and schedules events in your Apple Calendar.",
+          "NSCameraUsageDescription": "J.A.R.V.I.S. uses your camera to see and analyze photos with Gemini 4 Hydrogen Vision.",
+          "NSContactsUsageDescription": "J.A.R.V.I.S. looks up contacts so you can ask about, call, or message people.",
+          "NSLocalNetworkUsageDescription": "J.A.R.V.I.S. connects to your PC workstation and Vision TV on your home Wi-Fi.",
+          "NSLocationWhenInUseUsageDescription": "J.A.R.V.I.S. uses your location for live local weather, nearby answers, and Maps navigation.",
+          "NSMicrophoneUsageDescription": "J.A.R.V.I.S. uses your microphone to hear your voice commands.",
+          "NSPhotoLibraryUsageDescription": "J.A.R.V.I.S. analyzes photos you pick with Gemini 4 Hydrogen Vision.",
           "NSRemindersFullAccessUsageDescription": "J.A.R.V.I.S. reads and creates tasks in your Apple Reminders.",
-          "NSContactsUsageDescription": "J.A.R.V.I.S. looks up contacts so you can ask about, call, or message people."
+          "NSRemindersUsageDescription": "J.A.R.V.I.S. reads and creates tasks in your Apple Reminders.",
+          "NSSpeechRecognitionUsageDescription": "J.A.R.V.I.S. transcribes your voice commands on-device."
         }
-      }
+      },
+      "version": "2.0.0",
+      "versionDate": "2026-12-02T15:48:33Z",
+      "versionDescription": "v2.0.0: Camera & Photo Vision (Gemini 4 Hydrogen), Live Web Search on 5G, GPS Location/Weather/Maps, Hands-Free Continuous Mode, Siri & Back-Tap Instant Listen, Flashlight/Battery/Music/Timers, Apple Calendar/Reminders/Contacts, and In-App SideStore Update Checker.",
+      "downloadURL": "https://github.com/agastyasaxena12-afk/jarvis-ios-releases/releases/download/v2.0.0-b5/JARVIS.ipa",
+      "size": 799345
     }
   ],
   "news": []
