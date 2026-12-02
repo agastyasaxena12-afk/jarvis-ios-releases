@@ -15,6 +15,16 @@
       "tintColor": "#00E5FF",
       "versions": [
         {
+          "version": "2.1.0",
+          "buildVersion": "6",
+          "date": "2026-12-02T16:07:12Z",
+          "localizedDescription": "v2.1.0: Top Floating Arc Reactor HUD Popup (PC & Vision TV style), Bonjour zero-config PC discovery, persistent chat history, haptics, Quick iPhone Controls tab, Apple Calendar/Reminders sync to PC & Fire TV, and Stark Handoff.",
+          "downloadURL": "https://github.com/agastyasaxena12-afk/jarvis-ios-releases/releases/download/v2.1.0-b6/JARVIS.ipa",
+          "size": 828623,
+          "sha256": "4c8f0c51e9398f6578ad49850ac72fa646e474642821aece78b7ee310fd76414",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.0.0",
           "buildVersion": "5",
           "date": "2026-12-02T15:48:33Z",
@@ -61,11 +71,11 @@
           "NSSpeechRecognitionUsageDescription": "J.A.R.V.I.S. transcribes your voice commands on-device."
         }
       },
-      "version": "2.0.0",
-      "versionDate": "2026-12-02T15:48:33Z",
-      "versionDescription": "v2.0.0: Camera & Photo Vision (Gemini 4 Hydrogen), Live Web Search on 5G, GPS Location/Weather/Maps, Hands-Free Continuous Mode, Siri & Back-Tap Instant Listen, Flashlight/Battery/Music/Timers, Apple Calendar/Reminders/Contacts, and In-App SideStore Update Checker.",
-      "downloadURL": "https://github.com/agastyasaxena12-afk/jarvis-ios-releases/releases/download/v2.0.0-b5/JARVIS.ipa",
-      "size": 799345
+      "version": "2.1.0",
+      "versionDate": "2026-12-02T16:07:12Z",
+      "versionDescription": "v2.1.0: Top Floating Arc Reactor HUD Popup (PC & Vision TV style), Bonjour zero-config PC discovery, persistent chat history, haptics, Quick iPhone Controls tab, Apple Calendar/Reminders sync to PC & Fire TV, and Stark Handoff.",
+      "downloadURL": "https://github.com/agastyasaxena12-afk/jarvis-ios-releases/releases/download/v2.1.0-b6/JARVIS.ipa",
+      "size": 828623
     }
   ],
   "news": []
