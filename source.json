@@ -17,11 +17,12 @@
         {
           "version": "1.3.0",
           "buildVersion": "4",
-          "date": "2026-12-02",
+          "date": "2026-12-02T15:35:00Z",
           "localizedDescription": "Added native iPhone Apple Calendar, Reminders & Contacts support (read/add events & reminders, look up/call/text contacts) + live schedule context for Gemini 4 Hydrogen.",
           "downloadURL": "https://github.com/agastyasaxena12-afk/jarvis-ios-releases/releases/download/v1.3.0-b4/JARVIS.ipa",
           "size": 704829,
-          "minOSVersion": "16.0"
+          "minOSVersion": "16.0",
+          "sha256": "dec6d8c1cc067e1e1caa2e7e0f09352aed95df4be522566ea796d9ebf467ac1c"
         },
         {
           "version": "1.2.0",
@@ -38,7 +39,12 @@
         "privacy": {
           "NSMicrophoneUsageDescription": "J.A.R.V.I.S. uses your microphone to hear your voice commands.",
           "NSSpeechRecognitionUsageDescription": "J.A.R.V.I.S. transcribes your voice commands on-device.",
-          "NSLocalNetworkUsageDescription": "J.A.R.V.I.S. connects to your PC workstation and Vision TV on your home Wi-Fi."
+          "NSLocalNetworkUsageDescription": "J.A.R.V.I.S. connects to your PC workstation and Vision TV on your home Wi-Fi.",
+          "NSCalendarsUsageDescription": "J.A.R.V.I.S. reads and schedules events in your Apple Calendar.",
+          "NSCalendarsFullAccessUsageDescription": "J.A.R.V.I.S. reads and schedules events in your Apple Calendar.",
+          "NSRemindersUsageDescription": "J.A.R.V.I.S. reads and creates tasks in your Apple Reminders.",
+          "NSRemindersFullAccessUsageDescription": "J.A.R.V.I.S. reads and creates tasks in your Apple Reminders.",
+          "NSContactsUsageDescription": "J.A.R.V.I.S. looks up contacts so you can ask about, call, or message people."
         }
       }
     }
