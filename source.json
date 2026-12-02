@@ -15,6 +15,16 @@
       "tintColor": "#00E5FF",
       "versions": [
         {
+          "version": "2.3.0",
+          "buildVersion": "8",
+          "date": "2026-12-02T16:29:57Z",
+          "localizedDescription": "v2.3.0: Full PDF/File/Code/Audio/Photo attachments (+ menu), streamlined 3-tab Stark UI with compact quick chips & copy button, and full Fire TV + LG TV HDMI-CEC Power ON/OFF controls.",
+          "downloadURL": "https://github.com/agastyasaxena12-afk/jarvis-ios-releases/releases/download/v2.3.0-b8/JARVIS.ipa",
+          "size": 910673,
+          "sha256": "574f4503c444b25dd60d3dee66b3c15ef7735bb40b4a7bb1049a53b098367d06",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.2.0",
           "buildVersion": "7",
           "date": "2026-12-02T16:22:09Z",
@@ -81,11 +91,11 @@
           "NSSpeechRecognitionUsageDescription": "J.A.R.V.I.S. transcribes your voice commands on-device."
         }
       },
-      "version": "2.2.0",
-      "versionDate": "2026-12-02T16:22:09Z",
-      "versionDescription": "v2.2.0: Exact PC-style Holographic Square Arc-Reactor Popup gliding from top-center, Floating Picture-in-Picture (PiP) Arc Reactor over other apps, and Back-Tap / Siri Top System Arc Reactor Popup card.",
-      "downloadURL": "https://github.com/agastyasaxena12-afk/jarvis-ios-releases/releases/download/v2.2.0-b7/JARVIS.ipa",
-      "size": 874722
+      "version": "2.3.0",
+      "versionDate": "2026-12-02T16:29:57Z",
+      "versionDescription": "v2.3.0: Full PDF/File/Code/Audio/Photo attachments (+ menu), streamlined 3-tab Stark UI with compact quick chips & copy button, and full Fire TV + LG TV HDMI-CEC Power ON/OFF controls.",
+      "downloadURL": "https://github.com/agastyasaxena12-afk/jarvis-ios-releases/releases/download/v2.3.0-b8/JARVIS.ipa",
+      "size": 910673
     }
   ],
   "news": []
