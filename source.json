@@ -1,0 +1,38 @@
+{
+  "name": "Agastya J.A.R.V.I.S.",
+  "identifier": "com.agastya.jarvis.source",
+  "subtitle": "Over-the-air updates for J.A.R.V.I.S. for iPhone",
+  "iconURL": "https://raw.githubusercontent.com/agastyasaxena12-afk/jarvis-ios-releases/main/icon.png",
+  "tintColor": "#00E5FF",
+  "apps": [
+    {
+      "name": "J.A.R.V.I.S.",
+      "bundleIdentifier": "com.agastya.jarvis",
+      "developerName": "Agastya",
+      "subtitle": "Neural British Voice • Gemini 4 Hydrogen • PC & Vision TV Sync",
+      "localizedDescription": "Native J.A.R.V.I.S. assistant for iPhone with neural British voice (en-GB-RyanNeural), Gemini 4 Hydrogen brain, and automatic PC & Vision TV sync.",
+      "iconURL": "https://raw.githubusercontent.com/agastyasaxena12-afk/jarvis-ios-releases/main/icon.png",
+      "tintColor": "#00E5FF",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "buildVersion": "3",
+          "date": "2026-12-02",
+          "localizedDescription": "Neural British J.A.R.V.I.S. voice (en-GB-RyanNeural) on 5G & Wi-Fi + Gemini 4 Hydrogen brain + tap-to-replay speaker button.",
+          "downloadURL": "https://github.com/agastyasaxena12-afk/jarvis-ios-releases/releases/download/v1.2.0-b3/JARVIS.ipa",
+          "size": 645559,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "J.A.R.V.I.S. uses your microphone to hear your voice commands.",
+          "NSSpeechRecognitionUsageDescription": "J.A.R.V.I.S. transcribes your voice commands on-device.",
+          "NSLocalNetworkUsageDescription": "J.A.R.V.I.S. connects to your PC workstation and Vision TV on your home Wi-Fi."
+        }
+      }
+    }
+  ],
+  "news": []
+}
