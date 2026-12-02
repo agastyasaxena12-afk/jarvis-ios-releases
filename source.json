@@ -15,6 +15,15 @@
       "tintColor": "#00E5FF",
       "versions": [
         {
+          "version": "1.3.0",
+          "buildVersion": "4",
+          "date": "2026-12-02",
+          "localizedDescription": "Added native iPhone Apple Calendar, Reminders & Contacts support (read/add events & reminders, look up/call/text contacts) + live schedule context for Gemini 4 Hydrogen.",
+          "downloadURL": "https://github.com/agastyasaxena12-afk/jarvis-ios-releases/releases/download/v1.3.0-b4/JARVIS.ipa",
+          "size": 704829,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.2.0",
           "buildVersion": "3",
           "date": "2026-12-02",
