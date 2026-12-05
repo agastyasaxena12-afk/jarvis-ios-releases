@@ -15,6 +15,16 @@
       "tintColor": "#00E5FF",
       "versions": [
         {
+          "version": "2.5.1",
+          "buildVersion": "14",
+          "date": "2026-12-05T06:43:41Z",
+          "localizedDescription": "v2.5.1: Matching 24-tick PiP Arc Reactor loop, state-reactive dock ring, Hub obsidian cards, and Markdown chat.",
+          "downloadURL": "https://github.com/agastyasaxena12-afk/jarvis-ios-releases/releases/download/v2.5.1-b14/JARVIS.ipa",
+          "size": 1441375,
+          "sha256": "7af1d461c42d846a070f3e806286592ebeb44ef295665b39690a534394cea4ea",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.5.0",
           "buildVersion": "13",
           "date": "2026-12-05T06:29:19Z",
@@ -141,11 +151,11 @@
           "NSSpeechRecognitionUsageDescription": "J.A.R.V.I.S. transcribes your voice commands on-device."
         }
       },
-      "version": "2.5.0",
-      "versionDate": "2026-12-05T06:29:19Z",
-      "versionDescription": "v2.5.0: Unified Stark Holographic Obsidian Glass aesthetic across iPhone, HUD, 24-tick Arc Reactor with voice bars, and icon-badged controls.",
-      "downloadURL": "https://github.com/agastyasaxena12-afk/jarvis-ios-releases/releases/download/v2.5.0-b13/JARVIS.ipa",
-      "size": 1159711
+      "version": "2.5.1",
+      "versionDate": "2026-12-05T06:43:41Z",
+      "versionDescription": "v2.5.1: Matching 24-tick PiP Arc Reactor loop, state-reactive dock ring, Hub obsidian cards, and Markdown chat.",
+      "downloadURL": "https://github.com/agastyasaxena12-afk/jarvis-ios-releases/releases/download/v2.5.1-b14/JARVIS.ipa",
+      "size": 1441375
     }
   ],
   "news": []
