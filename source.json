@@ -15,6 +15,16 @@
       "tintColor": "#00E5FF",
       "versions": [
         {
+          "version": "2.5.0",
+          "buildVersion": "13",
+          "date": "2026-12-05T06:29:19Z",
+          "localizedDescription": "v2.5.0: Unified Stark Holographic Obsidian Glass aesthetic across iPhone, HUD, 24-tick Arc Reactor with voice bars, and icon-badged controls.",
+          "downloadURL": "https://github.com/agastyasaxena12-afk/jarvis-ios-releases/releases/download/v2.5.0-b13/JARVIS.ipa",
+          "size": 1159711,
+          "sha256": "df764b2d90684a1721de0d6c30b9d5fe936ecc336378d215ac8e27dd26f9f213",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.4.3",
           "buildVersion": "12",
           "date": "2026-12-04T14:15:27Z",
@@ -131,11 +141,11 @@
           "NSSpeechRecognitionUsageDescription": "J.A.R.V.I.S. transcribes your voice commands on-device."
         }
       },
-      "version": "2.4.3",
-      "versionDate": "2026-12-04T14:15:27Z",
-      "versionDescription": "v2.4.3: Fixed Arc Reactor logo tap target in TopArcHudView, guaranteed immediate Holographic Square Arc-Reactor Popup opening on tap (including permission/mic error display), and fixed AVAudioSession/AVAudioEngine reset conflict with PipArcReactorManager.",
-      "downloadURL": "https://github.com/agastyasaxena12-afk/jarvis-ios-releases/releases/download/v2.4.3-b12/JARVIS.ipa",
-      "size": 1132718
+      "version": "2.5.0",
+      "versionDate": "2026-12-05T06:29:19Z",
+      "versionDescription": "v2.5.0: Unified Stark Holographic Obsidian Glass aesthetic across iPhone, HUD, 24-tick Arc Reactor with voice bars, and icon-badged controls.",
+      "downloadURL": "https://github.com/agastyasaxena12-afk/jarvis-ios-releases/releases/download/v2.5.0-b13/JARVIS.ipa",
+      "size": 1159711
     }
   ],
   "news": []
