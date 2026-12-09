@@ -15,6 +15,16 @@
       "tintColor": "#00E5FF",
       "versions": [
         {
+          "version": "2.6.1",
+          "buildVersion": "16",
+          "date": "2026-12-09",
+          "localizedDescription": "v2.6.1: Direct 1-tap SideStore install button, App Group entitlements for JARVISStocksWidget, 5G Top Buys fallback feed, and schema-clean sourceURL.",
+          "downloadURL": "https://github.com/agastyasaxena12-afk/jarvis-ios-releases/releases/download/v2.6.1-b16/JARVIS.ipa",
+          "size": 1587846,
+          "sha256": "82c8ff8326224952c3118819f57022f99a549a06a8d4d67aa1556d637f49bad3",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.6.0",
           "buildVersion": "15",
           "date": "2026-12-09T08:16:12Z",
@@ -161,12 +171,13 @@
           "NSSpeechRecognitionUsageDescription": "J.A.R.V.I.S. transcribes your voice commands on-device."
         }
       },
-      "version": "2.6.0",
-      "versionDate": "2026-12-09T08:16:12Z",
-      "versionDescription": "v2.6.0: Auto-updating 6-pillar NSE Top Buys Screener in Hub & Home Screen JARVISStocksWidget (App Group sync with PC server).",
-      "downloadURL": "https://github.com/agastyasaxena12-afk/jarvis-ios-releases/releases/download/v2.6.0-b15/JARVIS.ipa",
-      "size": 1581232
+      "version": "2.6.1",
+      "versionDate": "2026-12-09",
+      "versionDescription": "v2.6.1: Direct 1-tap SideStore install button, App Group entitlements for JARVISStocksWidget, 5G Top Buys fallback feed, and schema-clean sourceURL.",
+      "downloadURL": "https://github.com/agastyasaxena12-afk/jarvis-ios-releases/releases/download/v2.6.1-b16/JARVIS.ipa",
+      "size": 1587846
     }
   ],
-  "news": []
+  "news": [],
+  "sourceURL": "https://raw.githubusercontent.com/agastyasaxena12-afk/jarvis-ios-releases/main/source.json"
 }
