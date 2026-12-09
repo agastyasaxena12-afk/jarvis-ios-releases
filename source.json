@@ -15,6 +15,16 @@
       "tintColor": "#00E5FF",
       "versions": [
         {
+          "version": "2.6.0",
+          "buildVersion": "15",
+          "date": "2026-12-09T08:16:12Z",
+          "localizedDescription": "v2.6.0: Auto-updating 6-pillar NSE Top Buys Screener in Hub & Home Screen JARVISStocksWidget (App Group sync with PC server).",
+          "downloadURL": "https://github.com/agastyasaxena12-afk/jarvis-ios-releases/releases/download/v2.6.0-b15/JARVIS.ipa",
+          "size": 1581232,
+          "sha256": "015ca49c08676cab4dd61907a09a2d3d98e6220a94038ec1b1366db9617405b8",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.5.1",
           "buildVersion": "14",
           "date": "2026-12-05T06:43:41Z",
@@ -151,11 +161,11 @@
           "NSSpeechRecognitionUsageDescription": "J.A.R.V.I.S. transcribes your voice commands on-device."
         }
       },
-      "version": "2.5.1",
-      "versionDate": "2026-12-05T06:43:41Z",
-      "versionDescription": "v2.5.1: Matching 24-tick PiP Arc Reactor loop, state-reactive dock ring, Hub obsidian cards, and Markdown chat.",
-      "downloadURL": "https://github.com/agastyasaxena12-afk/jarvis-ios-releases/releases/download/v2.5.1-b14/JARVIS.ipa",
-      "size": 1441375
+      "version": "2.6.0",
+      "versionDate": "2026-12-09T08:16:12Z",
+      "versionDescription": "v2.6.0: Auto-updating 6-pillar NSE Top Buys Screener in Hub & Home Screen JARVISStocksWidget (App Group sync with PC server).",
+      "downloadURL": "https://github.com/agastyasaxena12-afk/jarvis-ios-releases/releases/download/v2.6.0-b15/JARVIS.ipa",
+      "size": 1581232
     }
   ],
   "news": []
