@@ -15,6 +15,16 @@
       "tintColor": "#00E5FF",
       "versions": [
         {
+          "version": "2.6.2",
+          "buildVersion": "17",
+          "date": "2026-12-09",
+          "localizedDescription": "v2.6.2: Multi-attachment support (up to 8 photos, PDFs, files & docs per message) + 1-tap SideStore install & 5G Top Buys sync.",
+          "downloadURL": "https://github.com/agastyasaxena12-afk/jarvis-ios-releases/releases/download/v2.6.2-b17/JARVIS.ipa",
+          "size": 1595680,
+          "sha256": "b813ffb5069d19e7f1fe4d2bcb42b225fca342cfa3a859d56c45e801fdcdd7f7",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.6.1",
           "buildVersion": "16",
           "date": "2026-12-09",
@@ -171,11 +181,11 @@
           "NSSpeechRecognitionUsageDescription": "J.A.R.V.I.S. transcribes your voice commands on-device."
         }
       },
-      "version": "2.6.1",
+      "version": "2.6.2",
       "versionDate": "2026-12-09",
-      "versionDescription": "v2.6.1: Direct 1-tap SideStore install button, App Group entitlements for JARVISStocksWidget, 5G Top Buys fallback feed, and schema-clean sourceURL.",
-      "downloadURL": "https://github.com/agastyasaxena12-afk/jarvis-ios-releases/releases/download/v2.6.1-b16/JARVIS.ipa",
-      "size": 1587846
+      "versionDescription": "v2.6.2: Multi-attachment support (up to 8 photos, PDFs, files & docs per message) + 1-tap SideStore install & 5G Top Buys sync.",
+      "downloadURL": "https://github.com/agastyasaxena12-afk/jarvis-ios-releases/releases/download/v2.6.2-b17/JARVIS.ipa",
+      "size": 1595680
     }
   ],
   "news": [],
