@@ -15,6 +15,16 @@
       "tintColor": "#00E5FF",
       "versions": [
         {
+          "version": "2.6.3",
+          "buildVersion": "18",
+          "date": "2026-12-10",
+          "localizedDescription": "v2.6.3: Fix iPhone microphone on 5G with 16kHz WAV capture, SFSpeech fallback, and Gemini 5G audio processing.",
+          "downloadURL": "https://github.com/agastyasaxena12-afk/jarvis-ios-releases/releases/download/v2.6.3-b18/JARVIS.ipa",
+          "size": 1614982,
+          "sha256": "a0529b262359ce1f1a3e568dcf97fdfb6540db4f06f751914e056420976e3fd4",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.6.2",
           "buildVersion": "17",
           "date": "2026-12-09",
@@ -181,11 +191,11 @@
           "NSSpeechRecognitionUsageDescription": "J.A.R.V.I.S. transcribes your voice commands on-device."
         }
       },
-      "version": "2.6.2",
-      "versionDate": "2026-12-09",
-      "versionDescription": "v2.6.2: Multi-attachment support (up to 8 photos, PDFs, files & docs per message) + 1-tap SideStore install & 5G Top Buys sync.",
-      "downloadURL": "https://github.com/agastyasaxena12-afk/jarvis-ios-releases/releases/download/v2.6.2-b17/JARVIS.ipa",
-      "size": 1595680
+      "version": "2.6.3",
+      "versionDate": "2026-12-10",
+      "versionDescription": "v2.6.3: Fix iPhone microphone on 5G with 16kHz WAV capture, SFSpeech fallback, and Gemini 5G audio processing.",
+      "downloadURL": "https://github.com/agastyasaxena12-afk/jarvis-ios-releases/releases/download/v2.6.3-b18/JARVIS.ipa",
+      "size": 1614982
     }
   ],
   "news": [],
