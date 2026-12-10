@@ -15,6 +15,16 @@
       "tintColor": "#00E5FF",
       "versions": [
         {
+          "version": "2.6.4",
+          "buildVersion": "19",
+          "date": "2026-12-10",
+          "localizedDescription": "v2.6.4: Fix Microphone input format unavailable with AVAudioEngine retry + AVAudioRecorder 16kHz WAV fallback.",
+          "downloadURL": "https://github.com/agastyasaxena12-afk/jarvis-ios-releases/releases/download/v2.6.4-b19/JARVIS.ipa",
+          "size": 1621218,
+          "sha256": "fe6016fed75f00e4e3985030e15af4f3a6df9a441dbb8b5c4b486e4ed042d499",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.6.3",
           "buildVersion": "18",
           "date": "2026-12-10",
@@ -191,11 +201,11 @@
           "NSSpeechRecognitionUsageDescription": "J.A.R.V.I.S. transcribes your voice commands on-device."
         }
       },
-      "version": "2.6.3",
+      "version": "2.6.4",
       "versionDate": "2026-12-10",
-      "versionDescription": "v2.6.3: Fix iPhone microphone on 5G with 16kHz WAV capture, SFSpeech fallback, and Gemini 5G audio processing.",
-      "downloadURL": "https://github.com/agastyasaxena12-afk/jarvis-ios-releases/releases/download/v2.6.3-b18/JARVIS.ipa",
-      "size": 1614982
+      "versionDescription": "v2.6.4: Fix Microphone input format unavailable with AVAudioEngine retry + AVAudioRecorder 16kHz WAV fallback.",
+      "downloadURL": "https://github.com/agastyasaxena12-afk/jarvis-ios-releases/releases/download/v2.6.4-b19/JARVIS.ipa",
+      "size": 1621218
     }
   ],
   "news": [],
