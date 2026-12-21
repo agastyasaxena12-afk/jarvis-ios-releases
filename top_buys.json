@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-21 09:46 UTC",
+  "updated_at": "2026-12-21 10:02 UTC",
   "total_stocks": 2486,
   "regime": {
     "label": "BULL",
-    "nifty_close": 25540.55,
+    "nifty_close": 25553.7,
     "nifty_vs_50dma_pct": 5.0,
     "nifty_vs_200dma_pct": 7.15,
     "nifty_3m_return_pct": 10.81,
     "india_vix": 13.63,
     "sizing_multiplier": 1.0,
     "summary": "Nifty 50 above 50 & 200 DMA with controlled VIX; momentum & growth tilted.",
-    "nifty_day_change_pct": -0.73
+    "nifty_day_change_pct": -0.68
   },
   "model_report": {
     "n_panel_samples": 14549,
@@ -37,12 +37,12 @@
       "sector": "Entertainment",
       "signal": "BUY",
       "rec_score": 79.3,
-      "current_price": 1669.2,
+      "current_price": 1673.0,
       "pred_3m_target": 1845.95,
-      "pred_3m_move_pct": 10.59,
+      "pred_3m_move_pct": 10.34,
       "pred_3m_error_inr": 309.31,
       "stop_loss_inr": 1596.33,
-      "risk_reward_ratio": 2.43,
+      "risk_reward_ratio": 2.26,
       "suggested_weight_pct": 0.62,
       "pe_ratio": 34.4,
       "pb_ratio": 2.21,
@@ -53,7 +53,7 @@
       "red_flags": "NONE",
       "eod_close": 1712.7,
       "price_source": "groww_live",
-      "day_change_pct": -2.54
+      "day_change_pct": -2.32
     },
     {
       "rank": 2,
@@ -63,12 +63,12 @@
       "sector": "Transport Services",
       "signal": "STRONG BUY",
       "rec_score": 78.8,
-      "current_price": 1580.0,
+      "current_price": 1577.0,
       "pred_3m_target": 1721.28,
-      "pred_3m_move_pct": 8.94,
+      "pred_3m_move_pct": 9.15,
       "pred_3m_error_inr": 290.46,
       "stop_loss_inr": 1425.19,
-      "risk_reward_ratio": 0.91,
+      "risk_reward_ratio": 0.95,
       "suggested_weight_pct": 0.52,
       "pe_ratio": 5.52,
       "pb_ratio": 1.29,
@@ -79,7 +79,7 @@
       "red_flags": "NONE",
       "eod_close": 1545.0,
       "price_source": "groww_live",
-      "day_change_pct": 2.27
+      "day_change_pct": 2.07
     },
     {
       "rank": 4,
@@ -89,12 +89,12 @@
       "sector": "Chemicals & Petrochemicals",
       "signal": "BUY",
       "rec_score": 75.2,
-      "current_price": 11721.0,
+      "current_price": 11740.0,
       "pred_3m_target": 12803.31,
-      "pred_3m_move_pct": 9.23,
+      "pred_3m_move_pct": 9.06,
       "pred_3m_error_inr": 2153.23,
       "stop_loss_inr": 11461.56,
-      "risk_reward_ratio": 4.17,
+      "risk_reward_ratio": 3.82,
       "suggested_weight_pct": 0.5,
       "pe_ratio": 67.8,
       "pb_ratio": 13.9,
@@ -105,7 +105,7 @@
       "red_flags": "NONE",
       "eod_close": 12090.0,
       "price_source": "groww_live",
-      "day_change_pct": -3.05
+      "day_change_pct": -2.89
     },
     {
       "rank": 6,
@@ -115,12 +115,12 @@
       "sector": "Aerospace & Defense",
       "signal": "BUY",
       "rec_score": 74.6,
-      "current_price": 5748.5,
+      "current_price": 5760.0,
       "pred_3m_target": 5891.85,
-      "pred_3m_move_pct": 2.49,
+      "pred_3m_move_pct": 2.29,
       "pred_3m_error_inr": 714.1,
       "stop_loss_inr": 5293.74,
-      "risk_reward_ratio": 0.32,
+      "risk_reward_ratio": 0.28,
       "suggested_weight_pct": 1.58,
       "pe_ratio": 38.3,
       "pb_ratio": 8.34,
@@ -131,7 +131,7 @@
       "red_flags": "NONE",
       "eod_close": 5561.5,
       "price_source": "groww_live",
-      "day_change_pct": 3.36
+      "day_change_pct": 3.57
     },
     {
       "rank": 7,
@@ -141,12 +141,12 @@
       "sector": "Healthcare Services",
       "signal": "BUY",
       "rec_score": 74.5,
-      "current_price": 716.2,
+      "current_price": 717.0,
       "pred_3m_target": 745.05,
-      "pred_3m_move_pct": 4.03,
+      "pred_3m_move_pct": 3.91,
       "pred_3m_error_inr": 111.83,
       "stop_loss_inr": 659.74,
-      "risk_reward_ratio": 0.51,
+      "risk_reward_ratio": 0.49,
       "suggested_weight_pct": 0.58,
       "pe_ratio": 39.2,
       "pb_ratio": 4.99,
@@ -157,7 +157,7 @@
       "red_flags": "NONE",
       "eod_close": 701.55,
       "price_source": "groww_live",
-      "day_change_pct": 2.09
+      "day_change_pct": 2.2
     },
     {
       "rank": 10,
@@ -167,12 +167,12 @@
       "sector": "Oil",
       "signal": "BUY",
       "rec_score": 73.9,
-      "current_price": 604.4,
+      "current_price": 608.6,
       "pred_3m_target": 674.83,
-      "pred_3m_move_pct": 11.65,
+      "pred_3m_move_pct": 10.88,
       "pred_3m_error_inr": 126.11,
       "stop_loss_inr": 572.87,
-      "risk_reward_ratio": 2.23,
+      "risk_reward_ratio": 1.85,
       "suggested_weight_pct": 0.35,
       "pe_ratio": 9.38,
       "pb_ratio": 1.85,
@@ -183,7 +183,7 @@
       "red_flags": "NONE",
       "eod_close": 621.85,
       "price_source": "groww_live",
-      "day_change_pct": -2.81
+      "day_change_pct": -2.13
     },
     {
       "rank": 11,
@@ -193,12 +193,12 @@
       "sector": "Non - Ferrous Metals",
       "signal": "BUY",
       "rec_score": 73.7,
-      "current_price": 535.7,
+      "current_price": 536.75,
       "pred_3m_target": 584.86,
-      "pred_3m_move_pct": 9.18,
+      "pred_3m_move_pct": 8.96,
       "pred_3m_error_inr": 80.93,
       "stop_loss_inr": 519.12,
-      "risk_reward_ratio": 2.97,
+      "risk_reward_ratio": 2.73,
       "suggested_weight_pct": 1.11,
       "pe_ratio": 10.8,
       "pb_ratio": 7.5,
@@ -209,7 +209,7 @@
       "red_flags": "NONE",
       "eod_close": 546.8,
       "price_source": "groww_live",
-      "day_change_pct": -2.03
+      "day_change_pct": -1.84
     },
     {
       "rank": 12,
@@ -219,12 +219,12 @@
       "sector": "Ferrous Metals",
       "signal": "BUY",
       "rec_score": 73.2,
-      "current_price": 1300.4,
+      "current_price": 1300.0,
       "pred_3m_target": 1390.87,
-      "pred_3m_move_pct": 6.96,
+      "pred_3m_move_pct": 6.99,
       "pred_3m_error_inr": 179.86,
       "stop_loss_inr": 1271.86,
-      "risk_reward_ratio": 3.17,
+      "risk_reward_ratio": 3.23,
       "suggested_weight_pct": 1.7,
       "pe_ratio": 20.4,
       "pb_ratio": 2.83,
@@ -235,7 +235,7 @@
       "red_flags": "NONE",
       "eod_close": 1325.4,
       "price_source": "groww_live",
-      "day_change_pct": -1.89
+      "day_change_pct": -1.92
     },
     {
       "rank": 13,
@@ -245,12 +245,12 @@
       "sector": "Agricultural, Commercial & Construction Vehicles",
       "signal": "BUY",
       "rec_score": 73.1,
-      "current_price": 412.5,
+      "current_price": 413.0,
       "pred_3m_target": 456.92,
-      "pred_3m_move_pct": 10.77,
+      "pred_3m_move_pct": 10.63,
       "pred_3m_error_inr": 73.82,
       "stop_loss_inr": 398.08,
-      "risk_reward_ratio": 3.08,
+      "risk_reward_ratio": 2.94,
       "suggested_weight_pct": 1.09,
       "pe_ratio": 21.3,
       "pb_ratio": 9.98,
@@ -261,7 +261,7 @@
       "red_flags": "NONE",
       "eod_close": 425.95,
       "price_source": "groww_live",
-      "day_change_pct": -3.16
+      "day_change_pct": -3.04
     },
     {
       "rank": 15,
@@ -271,12 +271,12 @@
       "sector": "Automobiles",
       "signal": "BUY",
       "rec_score": 72.8,
-      "current_price": 5275.0,
+      "current_price": 5350.5,
       "pred_3m_target": 5759.7,
-      "pred_3m_move_pct": 9.19,
+      "pred_3m_move_pct": 7.65,
       "pred_3m_error_inr": 828.99,
       "stop_loss_inr": 5022.17,
-      "risk_reward_ratio": 1.92,
+      "risk_reward_ratio": 1.25,
       "suggested_weight_pct": 1.02,
       "pe_ratio": 17.3,
       "pb_ratio": 4.51,
@@ -287,7 +287,7 @@
       "red_flags": "NONE",
       "eod_close": 5338.0,
       "price_source": "groww_live",
-      "day_change_pct": -1.18
+      "day_change_pct": 0.23
     },
     {
       "rank": 16,
@@ -297,12 +297,12 @@
       "sector": "Leisure Services",
       "signal": "BUY",
       "rec_score": 72.6,
-      "current_price": 293.19,
+      "current_price": 293.63,
       "pred_3m_target": 315.82,
-      "pred_3m_move_pct": 7.72,
+      "pred_3m_move_pct": 7.56,
       "pred_3m_error_inr": 60.77,
       "stop_loss_inr": 267.4,
-      "risk_reward_ratio": 0.88,
+      "risk_reward_ratio": 0.85,
       "suggested_weight_pct": 0.36,
       "pe_ratio": 16.7,
       "pb_ratio": 4.23,
@@ -313,7 +313,7 @@
       "red_flags": "NONE",
       "eod_close": 290.2,
       "price_source": "groww_live",
-      "day_change_pct": 1.03
+      "day_change_pct": 1.18
     },
     {
       "rank": 17,
@@ -323,12 +323,12 @@
       "sector": "Cement & Cement Products",
       "signal": "BUY",
       "rec_score": 72.1,
-      "current_price": 11757.0,
+      "current_price": 11800.0,
       "pred_3m_target": 12717.68,
-      "pred_3m_move_pct": 8.17,
+      "pred_3m_move_pct": 7.78,
       "pred_3m_error_inr": 1456.7,
       "stop_loss_inr": 11602.52,
-      "risk_reward_ratio": 6.22,
+      "risk_reward_ratio": 4.65,
       "suggested_weight_pct": 1.61,
       "pe_ratio": 39.7,
       "pb_ratio": 4.8,
@@ -339,7 +339,7 @@
       "red_flags": "NONE",
       "eod_close": 12119.0,
       "price_source": "groww_live",
-      "day_change_pct": -2.99
+      "day_change_pct": -2.63
     },
     {
       "rank": 18,
@@ -349,12 +349,12 @@
       "sector": "Banks",
       "signal": "BUY",
       "rec_score": 72.0,
-      "current_price": 160.95,
+      "current_price": 161.4,
       "pred_3m_target": 185.82,
-      "pred_3m_move_pct": 15.45,
+      "pred_3m_move_pct": 15.13,
       "pred_3m_error_inr": 33.06,
       "stop_loss_inr": 159.6,
-      "risk_reward_ratio": 18.42,
+      "risk_reward_ratio": 13.57,
       "suggested_weight_pct": 0.8,
       "pe_ratio": 5.94,
       "pb_ratio": 0.79,
@@ -365,7 +365,7 @@
       "red_flags": "NONE",
       "eod_close": 171.99,
       "price_source": "groww_live",
-      "day_change_pct": -6.42
+      "day_change_pct": -6.16
     },
     {
       "rank": 19,
@@ -375,12 +375,12 @@
       "sector": "Transport Services",
       "signal": "BUY",
       "rec_score": 72.0,
-      "current_price": 305.9,
+      "current_price": 305.6,
       "pred_3m_target": 339.61,
-      "pred_3m_move_pct": 11.02,
+      "pred_3m_move_pct": 11.13,
       "pred_3m_error_inr": 74.24,
       "stop_loss_inr": 285.69,
-      "risk_reward_ratio": 1.67,
+      "risk_reward_ratio": 1.71,
       "suggested_weight_pct": 0.45,
       "pe_ratio": 16.7,
       "pb_ratio": 4.25,
@@ -391,7 +391,7 @@
       "red_flags": "NONE",
       "eod_close": 311.4,
       "price_source": "groww_live",
-      "day_change_pct": -1.77
+      "day_change_pct": -1.86
     },
     {
       "rank": 20,
@@ -401,12 +401,12 @@
       "sector": "Banks",
       "signal": "BUY",
       "rec_score": 71.9,
-      "current_price": 140.55,
+      "current_price": 143.4,
       "pred_3m_target": 158.22,
-      "pred_3m_move_pct": 12.57,
+      "pred_3m_move_pct": 10.33,
       "pred_3m_error_inr": 24.77,
       "stop_loss_inr": 139.94,
-      "risk_reward_ratio": 28.97,
+      "risk_reward_ratio": 4.28,
       "suggested_weight_pct": 1.36,
       "pe_ratio": 7.19,
       "pb_ratio": 1.02,
@@ -417,7 +417,7 @@
       "red_flags": "NONE",
       "eod_close": 148.7,
       "price_source": "groww_live",
-      "day_change_pct": -5.48
+      "day_change_pct": -3.56
     },
     {
       "rank": 21,
@@ -427,12 +427,12 @@
       "sector": "Food Products",
       "signal": "BUY",
       "rec_score": 71.9,
-      "current_price": 7212.0,
+      "current_price": 7229.5,
       "pred_3m_target": 7819.98,
-      "pred_3m_move_pct": 8.43,
+      "pred_3m_move_pct": 8.17,
       "pred_3m_error_inr": 1259.36,
       "stop_loss_inr": 6924.6,
-      "risk_reward_ratio": 2.12,
+      "risk_reward_ratio": 1.94,
       "suggested_weight_pct": 0.41,
       "pe_ratio": 21.9,
       "pb_ratio": 5.3,
@@ -443,7 +443,7 @@
       "red_flags": "NONE",
       "eod_close": 7369.0,
       "price_source": "groww_live",
-      "day_change_pct": -2.13
+      "day_change_pct": -1.89
     },
     {
       "rank": 24,
@@ -453,12 +453,12 @@
       "sector": "Agricultural Food & other Products",
       "signal": "BUY",
       "rec_score": 71.8,
-      "current_price": 111.76,
+      "current_price": 111.3,
       "pred_3m_target": 122.38,
-      "pred_3m_move_pct": 9.5,
+      "pred_3m_move_pct": 9.96,
       "pred_3m_error_inr": 28.3,
       "stop_loss_inr": 102.28,
-      "risk_reward_ratio": 1.12,
+      "risk_reward_ratio": 1.23,
       "suggested_weight_pct": 0.38,
       "pe_ratio": 16.2,
       "pb_ratio": 2.65,
@@ -469,7 +469,7 @@
       "red_flags": "HIGH_UNCERTAINTY",
       "eod_close": 111.5,
       "price_source": "groww_live",
-      "day_change_pct": 0.23
+      "day_change_pct": -0.18
     },
     {
       "rank": 25,
@@ -505,12 +505,12 @@
       "sector": "Auto Components",
       "signal": "BUY",
       "rec_score": 71.6,
-      "current_price": 1119.3,
+      "current_price": 1123.8,
       "pred_3m_target": 1204.8,
-      "pred_3m_move_pct": 7.64,
+      "pred_3m_move_pct": 7.21,
       "pred_3m_error_inr": 229.62,
       "stop_loss_inr": 1026.95,
-      "risk_reward_ratio": 0.93,
+      "risk_reward_ratio": 0.84,
       "suggested_weight_pct": 0.41,
       "pe_ratio": 18.1,
       "pb_ratio": 4.71,
@@ -521,7 +521,7 @@
       "red_flags": "NONE",
       "eod_close": 1113.6,
       "price_source": "groww_live",
-      "day_change_pct": 0.51
+      "day_change_pct": 0.92
     },
     {
       "rank": 29,
@@ -531,12 +531,12 @@
       "sector": "Construction",
       "signal": "BUY",
       "rec_score": 71.5,
-      "current_price": 325.65,
+      "current_price": 331.5,
       "pred_3m_target": 326.55,
-      "pred_3m_move_pct": 0.28,
+      "pred_3m_move_pct": -1.49,
       "pred_3m_error_inr": 74.48,
       "stop_loss_inr": 280.41,
-      "risk_reward_ratio": 0.02,
+      "risk_reward_ratio": -0.1,
       "suggested_weight_pct": 0.33,
       "pe_ratio": 19.6,
       "pb_ratio": 5.29,
@@ -547,7 +547,8 @@
       "red_flags": "NONE",
       "eod_close": 303.4,
       "price_source": "groww_live",
-      "day_change_pct": 7.33
+      "day_change_pct": 9.26,
+      "live_alert": "TARGET_REACHED"
     },
     {
       "rank": 31,
@@ -557,12 +558,12 @@
       "sector": "Transport Infrastructure",
       "signal": "BUY",
       "rec_score": 71.3,
-      "current_price": 160.7,
+      "current_price": 160.5,
       "pred_3m_target": 171.51,
-      "pred_3m_move_pct": 6.73,
+      "pred_3m_move_pct": 6.86,
       "pred_3m_error_inr": 23.7,
       "stop_loss_inr": 153.31,
-      "risk_reward_ratio": 1.46,
+      "risk_reward_ratio": 1.53,
       "suggested_weight_pct": 0.54,
       "pe_ratio": 14.6,
       "pb_ratio": 3.4,
@@ -573,7 +574,7 @@
       "red_flags": "NONE",
       "eod_close": 162.09,
       "price_source": "groww_live",
-      "day_change_pct": -0.86
+      "day_change_pct": -0.98
     },
     {
       "rank": 35,
@@ -583,12 +584,12 @@
       "sector": "Capital Markets",
       "signal": "BUY",
       "rec_score": 70.9,
-      "current_price": 1679.4,
+      "current_price": 1674.0,
       "pred_3m_target": 1756.35,
-      "pred_3m_move_pct": 4.58,
+      "pred_3m_move_pct": 4.92,
       "pred_3m_error_inr": 215.28,
       "stop_loss_inr": 1574.7,
-      "risk_reward_ratio": 0.73,
+      "risk_reward_ratio": 0.83,
       "suggested_weight_pct": 0.51,
       "pe_ratio": 25.8,
       "pb_ratio": 4.93,
@@ -599,7 +600,7 @@
       "red_flags": "NONE",
       "eod_close": 1656.0,
       "price_source": "groww_live",
-      "day_change_pct": 1.41
+      "day_change_pct": 1.09
     },
     {
       "rank": 36,
@@ -609,12 +610,12 @@
       "sector": "Aerospace & Defense",
       "signal": "BUY",
       "rec_score": 70.9,
-      "current_price": 1502.6,
+      "current_price": 1493.6,
       "pred_3m_target": 1670.48,
-      "pred_3m_move_pct": 11.17,
+      "pred_3m_move_pct": 11.84,
       "pred_3m_error_inr": 474.47,
       "stop_loss_inr": 1344.49,
-      "risk_reward_ratio": 1.06,
+      "risk_reward_ratio": 1.19,
       "suggested_weight_pct": 0.27,
       "pe_ratio": 46.0,
       "pb_ratio": 10.48,
@@ -625,7 +626,7 @@
       "red_flags": "HIGH_UNCERTAINTY",
       "eod_close": 1491.1,
       "price_source": "groww_live",
-      "day_change_pct": 0.77
+      "day_change_pct": 0.17
     },
     {
       "rank": 37,
@@ -635,12 +636,12 @@
       "sector": "Pharmaceuticals & Biotechnology",
       "signal": "BUY",
       "rec_score": 70.8,
-      "current_price": 2168.9,
+      "current_price": 2199.0,
       "pred_3m_target": 2411.82,
-      "pred_3m_move_pct": 11.2,
+      "pred_3m_move_pct": 9.68,
       "pred_3m_error_inr": 264.83,
       "stop_loss_inr": 2184.31,
-      "risk_reward_ratio": 24292.0,
+      "risk_reward_ratio": 14.49,
       "suggested_weight_pct": 1.27,
       "pe_ratio": 17.5,
       "pb_ratio": 4.09,
@@ -651,8 +652,7 @@
       "red_flags": "NONE",
       "eod_close": 2285.0,
       "price_source": "groww_live",
-      "day_change_pct": -5.08,
-      "live_alert": "STOP_LOSS_HIT"
+      "day_change_pct": -3.76
     },
     {
       "rank": 40,
@@ -662,12 +662,12 @@
       "sector": "Gas",
       "signal": "BUY",
       "rec_score": 70.7,
-      "current_price": 334.35,
+      "current_price": 331.1,
       "pred_3m_target": 359.16,
-      "pred_3m_move_pct": 7.42,
+      "pred_3m_move_pct": 8.47,
       "pred_3m_error_inr": 46.76,
       "stop_loss_inr": 322.72,
-      "risk_reward_ratio": 2.13,
+      "risk_reward_ratio": 3.35,
       "suggested_weight_pct": 0.87,
       "pe_ratio": 11.0,
       "pb_ratio": 2.1,
@@ -678,7 +678,7 @@
       "red_flags": "NONE",
       "eod_close": 340.05,
       "price_source": "groww_live",
-      "day_change_pct": -1.68
+      "day_change_pct": -2.63
     },
     {
       "rank": 41,
@@ -688,12 +688,12 @@
       "sector": "Consumable Fuels",
       "signal": "BUY",
       "rec_score": 70.6,
-      "current_price": 385.55,
+      "current_price": 391.9,
       "pred_3m_target": 407.32,
-      "pred_3m_move_pct": 5.65,
+      "pred_3m_move_pct": 3.93,
       "pred_3m_error_inr": 44.99,
       "stop_loss_inr": 375.38,
-      "risk_reward_ratio": 2.14,
+      "risk_reward_ratio": 0.93,
       "suggested_weight_pct": 1.57,
       "pe_ratio": 7.06,
       "pb_ratio": 1.85,
@@ -704,7 +704,7 @@
       "red_flags": "NONE",
       "eod_close": 388.15,
       "price_source": "groww_live",
-      "day_change_pct": -0.67
+      "day_change_pct": 0.97
     },
     {
       "rank": 44,
@@ -714,12 +714,12 @@
       "sector": "Transport Infrastructure",
       "signal": "BUY",
       "rec_score": 70.3,
-      "current_price": 1812.1,
+      "current_price": 1829.0,
       "pred_3m_target": 1910.28,
-      "pred_3m_move_pct": 5.42,
+      "pred_3m_move_pct": 4.44,
       "pred_3m_error_inr": 239.13,
       "stop_loss_inr": 1746.25,
-      "risk_reward_ratio": 1.49,
+      "risk_reward_ratio": 0.98,
       "suggested_weight_pct": 1.18,
       "pe_ratio": 30.6,
       "pb_ratio": 4.14,
@@ -730,7 +730,7 @@
       "red_flags": "NONE",
       "eod_close": 1825.4,
       "price_source": "groww_live",
-      "day_change_pct": -0.73
+      "day_change_pct": 0.2
     },
     {
       "rank": 46,
@@ -740,12 +740,12 @@
       "sector": "Banks",
       "signal": "BUY",
       "rec_score": 70.2,
-      "current_price": 194.84,
+      "current_price": 196.0,
       "pred_3m_target": 220.96,
-      "pred_3m_move_pct": 13.41,
+      "pred_3m_move_pct": 12.73,
       "pred_3m_error_inr": 38.59,
       "stop_loss_inr": 192.77,
-      "risk_reward_ratio": 12.62,
+      "risk_reward_ratio": 7.73,
       "suggested_weight_pct": 1.02,
       "pe_ratio": 6.79,
       "pb_ratio": 1.04,
@@ -756,7 +756,7 @@
       "red_flags": "NONE",
       "eod_close": 206.5,
       "price_source": "groww_live",
-      "day_change_pct": -5.65
+      "day_change_pct": -5.08
     },
     {
       "rank": 50,
@@ -766,12 +766,12 @@
       "sector": "Industrial Products",
       "signal": "BUY",
       "rec_score": 69.8,
-      "current_price": 188.73,
+      "current_price": 188.5,
       "pred_3m_target": 198.99,
-      "pred_3m_move_pct": 5.44,
+      "pred_3m_move_pct": 5.56,
       "pred_3m_error_inr": 49.16,
       "stop_loss_inr": 170.42,
-      "risk_reward_ratio": 0.56,
+      "risk_reward_ratio": 0.58,
       "suggested_weight_pct": 0.3,
       "pe_ratio": 27.0,
       "pb_ratio": 4.56,
@@ -782,7 +782,7 @@
       "red_flags": "HIGH_UNCERTAINTY",
       "eod_close": 183.91,
       "price_source": "groww_live",
-      "day_change_pct": 2.62
+      "day_change_pct": 2.5
     },
     {
       "rank": 51,
@@ -792,12 +792,12 @@
       "sector": "Automobiles",
       "signal": "BUY",
       "rec_score": 69.6,
-      "current_price": 8384.0,
+      "current_price": 8133.0,
       "pred_3m_target": 8787.81,
-      "pred_3m_move_pct": 4.82,
+      "pred_3m_move_pct": 8.05,
       "pred_3m_error_inr": 1050.53,
       "stop_loss_inr": 8057.16,
-      "risk_reward_ratio": 1.24,
+      "risk_reward_ratio": 8.63,
       "suggested_weight_pct": 1.29,
       "pe_ratio": 38.4,
       "pb_ratio": 8.92,
@@ -808,7 +808,7 @@
       "red_flags": "NONE",
       "eod_close": 8411.0,
       "price_source": "groww_live",
-      "day_change_pct": -0.32
+      "day_change_pct": -3.31
     },
     {
       "rank": 53,
@@ -818,12 +818,12 @@
       "sector": "Pharmaceuticals & Biotechnology",
       "signal": "BUY",
       "rec_score": 69.5,
-      "current_price": 4368.0,
+      "current_price": 4361.3,
       "pred_3m_target": 4510.09,
-      "pred_3m_move_pct": 3.25,
+      "pred_3m_move_pct": 3.41,
       "pred_3m_error_inr": 909.85,
       "stop_loss_inr": 4001.04,
-      "risk_reward_ratio": 0.39,
+      "risk_reward_ratio": 0.41,
       "suggested_weight_pct": 0.31,
       "pe_ratio": 79.3,
       "pb_ratio": 18.74,
@@ -834,7 +834,7 @@
       "red_flags": "NONE",
       "eod_close": 4253.6,
       "price_source": "groww_live",
-      "day_change_pct": 2.69
+      "day_change_pct": 2.53
     },
     {
       "rank": 54,
@@ -844,12 +844,12 @@
       "sector": "Gas",
       "signal": "BUY",
       "rec_score": 69.3,
-      "current_price": 186.4,
+      "current_price": 186.5,
       "pred_3m_target": 199.95,
-      "pred_3m_move_pct": 7.27,
+      "pred_3m_move_pct": 7.21,
       "pred_3m_error_inr": 26.1,
       "stop_loss_inr": 179.58,
-      "risk_reward_ratio": 1.99,
+      "risk_reward_ratio": 1.94,
       "suggested_weight_pct": 1.33,
       "pe_ratio": 9.75,
       "pb_ratio": 1.27,
@@ -860,7 +860,7 @@
       "red_flags": "NONE",
       "eod_close": 189.53,
       "price_source": "groww_live",
-      "day_change_pct": -1.65
+      "day_change_pct": -1.6
     },
     {
       "rank": 56,
@@ -870,12 +870,12 @@
       "sector": "Commercial Services & Supplies",
       "signal": "BUY",
       "rec_score": 69.2,
-      "current_price": 26.43,
+      "current_price": 26.55,
       "pred_3m_target": 30.02,
-      "pred_3m_move_pct": 13.58,
+      "pred_3m_move_pct": 13.07,
       "pred_3m_error_inr": 6.47,
       "stop_loss_inr": 25.03,
-      "risk_reward_ratio": 2.56,
+      "risk_reward_ratio": 2.28,
       "suggested_weight_pct": 0.06,
       "pe_ratio": 10.4,
       "pb_ratio": 1.76,
@@ -886,7 +886,7 @@
       "red_flags": "NONE",
       "eod_close": 27.5,
       "price_source": "groww_live",
-      "day_change_pct": -3.89
+      "day_change_pct": -3.45
     },
     {
       "rank": 62,
@@ -896,12 +896,12 @@
       "sector": "Petroleum Products",
       "signal": "BUY",
       "rec_score": 68.9,
-      "current_price": 144.46,
+      "current_price": 143.25,
       "pred_3m_target": 153.12,
-      "pred_3m_move_pct": 5.99,
+      "pred_3m_move_pct": 6.89,
       "pred_3m_error_inr": 17.52,
       "stop_loss_inr": 138.47,
-      "risk_reward_ratio": 1.45,
+      "risk_reward_ratio": 2.06,
       "suggested_weight_pct": 1.33,
       "pe_ratio": 4.27,
       "pb_ratio": 0.87,
@@ -912,7 +912,7 @@
       "red_flags": "NONE",
       "eod_close": 145.0,
       "price_source": "groww_live",
-      "day_change_pct": -0.37
+      "day_change_pct": -1.21
     },
     {
       "rank": 74,
@@ -922,12 +922,12 @@
       "sector": "Insurance",
       "signal": "BUY",
       "rec_score": 68.4,
-      "current_price": 323.8,
+      "current_price": 323.4,
       "pred_3m_target": 348.26,
-      "pred_3m_move_pct": 7.55,
+      "pred_3m_move_pct": 7.69,
       "pred_3m_error_inr": 40.22,
       "stop_loss_inr": 315.75,
-      "risk_reward_ratio": 3.04,
+      "risk_reward_ratio": 3.25,
       "suggested_weight_pct": 1.02,
       "pe_ratio": 6.46,
       "pb_ratio": 0.78,
@@ -938,7 +938,7 @@
       "red_flags": "NONE",
       "eod_close": 330.2,
       "price_source": "groww_live",
-      "day_change_pct": -1.94
+      "day_change_pct": -2.06
     },
     {
       "rank": 75,
@@ -948,12 +948,12 @@
       "sector": "Banks",
       "signal": "BUY",
       "rec_score": 68.4,
-      "current_price": 288.9,
+      "current_price": 293.7,
       "pred_3m_target": 320.03,
-      "pred_3m_move_pct": 10.78,
+      "pred_3m_move_pct": 8.96,
       "pred_3m_error_inr": 46.93,
       "stop_loss_inr": 286.25,
-      "risk_reward_ratio": 11.75,
+      "risk_reward_ratio": 3.53,
       "suggested_weight_pct": 1.18,
       "pe_ratio": 6.27,
       "pb_ratio": 0.85,
@@ -964,7 +964,7 @@
       "red_flags": "NONE",
       "eod_close": 303.0,
       "price_source": "groww_live",
-      "day_change_pct": -4.65
+      "day_change_pct": -3.07
     },
     {
       "rank": 79,
@@ -974,12 +974,12 @@
       "sector": "Minerals & Mining",
       "signal": "BUY",
       "rec_score": 68.3,
-      "current_price": 65.77,
+      "current_price": 66.3,
       "pred_3m_target": 70.33,
-      "pred_3m_move_pct": 6.93,
+      "pred_3m_move_pct": 6.08,
       "pred_3m_error_inr": 7.76,
       "stop_loss_inr": 64.45,
-      "risk_reward_ratio": 3.45,
+      "risk_reward_ratio": 2.18,
       "suggested_weight_pct": 0.86,
       "pe_ratio": 7.92,
       "pb_ratio": 1.6,
@@ -990,7 +990,7 @@
       "red_flags": "NONE",
       "eod_close": 66.95,
       "price_source": "groww_live",
-      "day_change_pct": -1.76
+      "day_change_pct": -0.97
     },
     {
       "rank": 87,
@@ -1000,12 +1000,12 @@
       "sector": "Agricultural Food & other Products",
       "signal": "BUY",
       "rec_score": 68.1,
-      "current_price": 952.0,
+      "current_price": 946.3,
       "pred_3m_target": 1011.46,
-      "pred_3m_move_pct": 6.25,
+      "pred_3m_move_pct": 6.89,
       "pred_3m_error_inr": 140.16,
       "stop_loss_inr": 933.96,
-      "risk_reward_ratio": 3.3,
+      "risk_reward_ratio": 5.28,
       "suggested_weight_pct": 1.1,
       "pe_ratio": 61.2,
       "pb_ratio": 26.1,
@@ -1016,7 +1016,7 @@
       "red_flags": "NONE",
       "eod_close": 972.0,
       "price_source": "groww_live",
-      "day_change_pct": -2.06
+      "day_change_pct": -2.64
     },
     {
       "rank": 88,
@@ -1026,12 +1026,12 @@
       "sector": "IT - Services",
       "signal": "BUY",
       "rec_score": 68.0,
-      "current_price": 4500.0,
+      "current_price": 4509.0,
       "pred_3m_target": 4780.87,
-      "pred_3m_move_pct": 6.24,
+      "pred_3m_move_pct": 6.03,
       "pred_3m_error_inr": 858.88,
       "stop_loss_inr": 4285.2,
-      "risk_reward_ratio": 1.31,
+      "risk_reward_ratio": 1.21,
       "suggested_weight_pct": 0.63,
       "pe_ratio": 34.4,
       "pb_ratio": 6.78,
@@ -1042,7 +1042,7 @@
       "red_flags": "NONE",
       "eod_close": 4525.2,
       "price_source": "groww_live",
-      "day_change_pct": -0.56
+      "day_change_pct": -0.36
     },
     {
       "rank": 90,
@@ -1052,12 +1052,12 @@
       "sector": "Auto Components",
       "signal": "BUY",
       "rec_score": 67.9,
-      "current_price": 196.63,
+      "current_price": 196.67,
       "pred_3m_target": 222.05,
-      "pred_3m_move_pct": 12.93,
+      "pred_3m_move_pct": 12.9,
       "pred_3m_error_inr": 55.01,
       "stop_loss_inr": 186.72,
-      "risk_reward_ratio": 2.57,
+      "risk_reward_ratio": 2.55,
       "suggested_weight_pct": 0.29,
       "pe_ratio": 23.5,
       "pb_ratio": 4.5,
@@ -1068,7 +1068,7 @@
       "red_flags": "HIGH_UNCERTAINTY",
       "eod_close": 204.11,
       "price_source": "groww_live",
-      "day_change_pct": -3.66
+      "day_change_pct": -3.65
     },
     {
       "rank": 92,
@@ -1078,12 +1078,12 @@
       "sector": "Power",
       "signal": "BUY",
       "rec_score": 67.8,
-      "current_price": 318.55,
+      "current_price": 321.55,
       "pred_3m_target": 335.9,
-      "pred_3m_move_pct": 5.45,
+      "pred_3m_move_pct": 4.46,
       "pred_3m_error_inr": 37.38,
       "stop_loss_inr": 309.41,
-      "risk_reward_ratio": 1.9,
+      "risk_reward_ratio": 1.18,
       "suggested_weight_pct": 1.61,
       "pe_ratio": 10.4,
       "pb_ratio": 1.45,
@@ -1094,7 +1094,7 @@
       "red_flags": "NONE",
       "eod_close": 322.55,
       "price_source": "groww_live",
-      "day_change_pct": -1.24
+      "day_change_pct": -0.31
     },
     {
       "rank": 97,
@@ -1104,12 +1104,12 @@
       "sector": "Automobiles",
       "signal": "BUY",
       "rec_score": 67.6,
-      "current_price": 3464.4,
+      "current_price": 3510.0,
       "pred_3m_target": 3626.44,
-      "pred_3m_move_pct": 4.68,
+      "pred_3m_move_pct": 3.32,
       "pred_3m_error_inr": 499.22,
       "stop_loss_inr": 3299.29,
-      "risk_reward_ratio": 0.98,
+      "risk_reward_ratio": 0.55,
       "suggested_weight_pct": 1.16,
       "pe_ratio": 21.6,
       "pb_ratio": 4.43,
@@ -1120,7 +1120,7 @@
       "red_flags": "NONE",
       "eod_close": 3462.0,
       "price_source": "groww_live",
-      "day_change_pct": 0.07
+      "day_change_pct": 1.39
     },
     {
       "rank": 107,
@@ -1130,12 +1130,12 @@
       "sector": "Petroleum Products",
       "signal": "BUY",
       "rec_score": 67.3,
-      "current_price": 244.79,
+      "current_price": 244.6,
       "pred_3m_target": 269.47,
-      "pred_3m_move_pct": 10.08,
+      "pred_3m_move_pct": 10.17,
       "pred_3m_error_inr": 64.06,
       "stop_loss_inr": 228.4,
-      "risk_reward_ratio": 1.51,
+      "risk_reward_ratio": 1.54,
       "suggested_weight_pct": 0.24,
       "pe_ratio": 5.18,
       "pb_ratio": 1.38,
@@ -1146,7 +1146,7 @@
       "red_flags": "HIGH_UNCERTAINTY",
       "eod_close": 245.44,
       "price_source": "groww_live",
-      "day_change_pct": -0.26
+      "day_change_pct": -0.34
     },
     {
       "rank": 120,
@@ -1156,12 +1156,12 @@
       "sector": "Pharmaceuticals & Biotechnology",
       "signal": "BUY",
       "rec_score": 66.6,
-      "current_price": 5696.5,
+      "current_price": 5730.0,
       "pred_3m_target": 6158.83,
-      "pred_3m_move_pct": 8.12,
+      "pred_3m_move_pct": 7.48,
       "pred_3m_error_inr": 895.54,
       "stop_loss_inr": 5519.26,
-      "risk_reward_ratio": 2.61,
+      "risk_reward_ratio": 2.03,
       "suggested_weight_pct": 0.43,
       "pe_ratio": 26.8,
       "pb_ratio": 14.53,
@@ -1172,7 +1172,7 @@
       "red_flags": "NONE",
       "eod_close": 5819.0,
       "price_source": "groww_live",
-      "day_change_pct": -2.11
+      "day_change_pct": -1.53
     },
     {
       "rank": 131,
@@ -1182,12 +1182,12 @@
       "sector": "Personal Products",
       "signal": "BUY",
       "rec_score": 66.1,
-      "current_price": 7406.5,
+      "current_price": 7411.0,
       "pred_3m_target": 7833.88,
-      "pred_3m_move_pct": 5.77,
+      "pred_3m_move_pct": 5.71,
       "pred_3m_error_inr": 869.6,
       "stop_loss_inr": 7230.5,
-      "risk_reward_ratio": 2.43,
+      "risk_reward_ratio": 2.34,
       "suggested_weight_pct": 0.57,
       "pe_ratio": 35.8,
       "pb_ratio": 22.79,
@@ -1198,7 +1198,7 @@
       "red_flags": "NONE",
       "eod_close": 7503.0,
       "price_source": "groww_live",
-      "day_change_pct": -1.29
+      "day_change_pct": -1.23
     },
     {
       "rank": 132,
@@ -1208,12 +1208,12 @@
       "sector": "Diversified FMCG",
       "signal": "BUY",
       "rec_score": 66.1,
-      "current_price": 302.85,
+      "current_price": 300.0,
       "pred_3m_target": 319.0,
-      "pred_3m_move_pct": 5.33,
+      "pred_3m_move_pct": 6.33,
       "pred_3m_error_inr": 39.28,
       "stop_loss_inr": 292.4,
-      "risk_reward_ratio": 1.55,
+      "risk_reward_ratio": 2.5,
       "suggested_weight_pct": 1.31,
       "pe_ratio": 19.8,
       "pb_ratio": 5.25,
@@ -1224,7 +1224,7 @@
       "red_flags": "NONE",
       "eod_close": 305.0,
       "price_source": "groww_live",
-      "day_change_pct": -0.7
+      "day_change_pct": -1.64
     },
     {
       "rank": 139,
@@ -1234,12 +1234,12 @@
       "sector": "Non - Ferrous Metals",
       "signal": "BUY",
       "rec_score": 65.6,
-      "current_price": 300.35,
+      "current_price": 307.0,
       "pred_3m_target": 323.93,
-      "pred_3m_move_pct": 7.85,
+      "pred_3m_move_pct": 5.51,
       "pred_3m_error_inr": 52.66,
       "stop_loss_inr": 285.61,
-      "risk_reward_ratio": 1.6,
+      "risk_reward_ratio": 0.79,
       "suggested_weight_pct": 0.5,
       "pe_ratio": 7.52,
       "pb_ratio": 2.15,
@@ -1250,7 +1250,7 @@
       "red_flags": "NONE",
       "eod_close": 304.05,
       "price_source": "groww_live",
-      "day_change_pct": -1.22
+      "day_change_pct": 0.97
     },
     {
       "rank": 141,
@@ -1260,12 +1260,12 @@
       "sector": "Construction",
       "signal": "BUY",
       "rec_score": 65.6,
-      "current_price": 4289.1,
+      "current_price": 4290.0,
       "pred_3m_target": 4472.28,
-      "pred_3m_move_pct": 4.27,
+      "pred_3m_move_pct": 4.25,
       "pred_3m_error_inr": 501.24,
       "stop_loss_inr": 4177.18,
-      "risk_reward_ratio": 1.64,
+      "risk_reward_ratio": 1.62,
       "suggested_weight_pct": 1.15,
       "pe_ratio": 31.2,
       "pb_ratio": 5.23,
@@ -1276,7 +1276,7 @@
       "red_flags": "NONE",
       "eod_close": 4324.8,
       "price_source": "groww_live",
-      "day_change_pct": -0.83
+      "day_change_pct": -0.8
     },
     {
       "rank": 156,
@@ -1286,12 +1286,12 @@
       "sector": "Agricultural Food & other Products",
       "signal": "BUY",
       "rec_score": 65.0,
-      "current_price": 373.3,
+      "current_price": 378.05,
       "pred_3m_target": 402.46,
-      "pred_3m_move_pct": 7.81,
+      "pred_3m_move_pct": 6.46,
       "pred_3m_error_inr": 70.7,
       "stop_loss_inr": 351.58,
-      "risk_reward_ratio": 1.34,
+      "risk_reward_ratio": 0.92,
       "suggested_weight_pct": 0.3,
       "pe_ratio": 10.8,
       "pb_ratio": 1.47,
@@ -1302,7 +1302,7 @@
       "red_flags": "NONE",
       "eod_close": 377.05,
       "price_source": "groww_live",
-      "day_change_pct": -0.99
+      "day_change_pct": 0.27
     },
     {
       "rank": 164,
@@ -1312,12 +1312,12 @@
       "sector": "Auto Components",
       "signal": "BUY",
       "rec_score": 64.8,
-      "current_price": 1702.8,
+      "current_price": 1701.0,
       "pred_3m_target": 1813.58,
-      "pred_3m_move_pct": 6.51,
+      "pred_3m_move_pct": 6.62,
       "pred_3m_error_inr": 237.08,
       "stop_loss_inr": 1630.09,
-      "risk_reward_ratio": 1.52,
+      "risk_reward_ratio": 1.59,
       "suggested_weight_pct": 0.38,
       "pe_ratio": 12.7,
       "pb_ratio": 2.27,
@@ -1328,7 +1328,7 @@
       "red_flags": "NONE",
       "eod_close": 1720.5,
       "price_source": "groww_live",
-      "day_change_pct": -1.03
+      "day_change_pct": -1.13
     },
     {
       "rank": 168,
@@ -1338,12 +1338,12 @@
       "sector": "Commercial Services & Supplies",
       "signal": "BUY",
       "rec_score": 64.6,
-      "current_price": 821.4,
+      "current_price": 820.0,
       "pred_3m_target": 866.93,
-      "pred_3m_move_pct": 5.54,
+      "pred_3m_move_pct": 5.72,
       "pred_3m_error_inr": 100.48,
       "stop_loss_inr": 799.3,
-      "risk_reward_ratio": 2.06,
+      "risk_reward_ratio": 2.27,
       "suggested_weight_pct": 0.38,
       "pe_ratio": 12.5,
       "pb_ratio": 4.99,
@@ -1354,10 +1354,10 @@
       "red_flags": "NONE",
       "eod_close": 831.75,
       "price_source": "groww_live",
-      "day_change_pct": -1.24
+      "day_change_pct": -1.41
     }
   ],
   "eod_updated_at": "2026-12-20 10:03 UTC",
-  "live_updated_at": "2026-12-21 15:16 IST",
+  "live_updated_at": "2026-12-21 15:32 IST",
   "price_source": "groww_live"
 }
