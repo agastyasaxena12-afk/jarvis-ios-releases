@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 13:05 UTC",
+  "updated_at": "2026-12-25 03:46 UTC",
   "total_stocks": 2509,
   "regime": {
     "label": "BULL",
@@ -9,7 +9,8 @@
     "nifty_3m_return_pct": 8.36,
     "india_vix": 12.66,
     "sizing_multiplier": 1.0,
-    "summary": "Nifty 50 above 50 & 200 DMA with controlled VIX; momentum & growth tilted."
+    "summary": "Nifty 50 above 50 & 200 DMA with controlled VIX; momentum & growth tilted.",
+    "nifty_day_change_pct": -0.96
   },
   "model_report": {
     "n_panel_samples": 12000,
@@ -56,7 +57,12 @@
       "dist_dma50_pct": -0.024802639103593815,
       "vol_252d_pct": 37.89353012783196,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 1555.9,
+      "price_source": "groww_live",
+      "day_change_pct": -3.01,
+      "eod_signal": "STRONG BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 2,
@@ -85,7 +91,12 @@
       "dist_dma50_pct": 0.8380731051094381,
       "vol_252d_pct": 32.71768392731907,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 1617.6,
+      "price_source": "groww_live",
+      "day_change_pct": -3.46,
+      "eod_signal": "STRONG BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 4,
@@ -114,7 +125,12 @@
       "dist_dma50_pct": 20.34846419119416,
       "vol_252d_pct": 35.18249175076487,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 12005.0,
+      "price_source": "groww_live",
+      "day_change_pct": 1.93,
+      "eod_signal": "STRONG BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 5,
@@ -143,7 +159,12 @@
       "dist_dma50_pct": 8.85130272690251,
       "vol_252d_pct": 31.82184574039766,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 745.7,
+      "price_source": "groww_live",
+      "day_change_pct": -2.44,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 6,
@@ -172,7 +193,12 @@
       "dist_dma50_pct": 10.844660520169501,
       "vol_252d_pct": 27.69161069467779,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 5678.0,
+      "price_source": "groww_live",
+      "day_change_pct": -0.86,
+      "eod_signal": "STRONG BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 8,
@@ -201,7 +227,12 @@
       "dist_dma50_pct": -0.3279548396801224,
       "vol_252d_pct": 39.832628476764285,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 775.3,
+      "price_source": "groww_live",
+      "day_change_pct": 0.12,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 9,
@@ -230,7 +261,12 @@
       "dist_dma50_pct": 5.654987339580608,
       "vol_252d_pct": 43.48114892596448,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 4393.8,
+      "price_source": "groww_live",
+      "day_change_pct": -0.91,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 10,
@@ -259,7 +295,12 @@
       "dist_dma50_pct": 7.461950559865849,
       "vol_252d_pct": 39.22608709332004,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 3940.0,
+      "price_source": "groww_live",
+      "day_change_pct": -1.38,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 11,
@@ -288,7 +329,12 @@
       "dist_dma50_pct": 0.6530811658757907,
       "vol_252d_pct": 35.44574141713655,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 309.0,
+      "price_source": "groww_live",
+      "day_change_pct": -1.07,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 12,
@@ -317,7 +363,12 @@
       "dist_dma50_pct": -0.5099238744533552,
       "vol_252d_pct": 37.89785175931941,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 534.4,
+      "price_source": "groww_live",
+      "day_change_pct": 0.27,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 13,
@@ -346,7 +397,12 @@
       "dist_dma50_pct": 8.585505222837476,
       "vol_252d_pct": 29.992266903127856,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 706.15,
+      "price_source": "groww_live",
+      "day_change_pct": -2.55,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 14,
@@ -375,7 +431,12 @@
       "dist_dma50_pct": 11.06147178004029,
       "vol_252d_pct": 36.98087007355042,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 4251.0,
+      "price_source": "groww_live",
+      "day_change_pct": -1.42,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 15,
@@ -404,7 +465,12 @@
       "dist_dma50_pct": 5.1382041743790685,
       "vol_252d_pct": 41.955406910083255,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 105.31,
+      "price_source": "groww_live",
+      "day_change_pct": -1.35,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 16,
@@ -433,7 +499,12 @@
       "dist_dma50_pct": 6.464951661070817,
       "vol_252d_pct": 38.40915915619488,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 465.05,
+      "price_source": "groww_live",
+      "day_change_pct": -1.98,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 17,
@@ -462,7 +533,12 @@
       "dist_dma50_pct": 3.554410363206384,
       "vol_252d_pct": 26.418574639781074,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 146.69,
+      "price_source": "groww_live",
+      "day_change_pct": 0.38,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 18,
@@ -491,7 +567,12 @@
       "dist_dma50_pct": 15.163011494110034,
       "vol_252d_pct": 49.51195522590053,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 2594.8,
+      "price_source": "groww_live",
+      "day_change_pct": 0.55,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 19,
@@ -520,7 +601,12 @@
       "dist_dma50_pct": 19.449014579113655,
       "vol_252d_pct": 45.35485593704839,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 276.47,
+      "price_source": "groww_live",
+      "day_change_pct": -2.76,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 20,
@@ -549,7 +635,12 @@
       "dist_dma50_pct": 13.626937888812108,
       "vol_252d_pct": 32.90358716326847,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 575.35,
+      "price_source": "groww_live",
+      "day_change_pct": -0.17,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 21,
@@ -578,7 +669,12 @@
       "dist_dma50_pct": 6.395581502526082,
       "vol_252d_pct": 37.97233867201945,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 736.45,
+      "price_source": "groww_live",
+      "day_change_pct": -2.09,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 22,
@@ -607,7 +703,12 @@
       "dist_dma50_pct": 2.776882307470996,
       "vol_252d_pct": 21.393933943272103,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 296.5,
+      "price_source": "groww_live",
+      "day_change_pct": -2.44,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 23,
@@ -636,7 +737,12 @@
       "dist_dma50_pct": 22.099842800264845,
       "vol_252d_pct": 34.76158401855148,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 960.8,
+      "price_source": "groww_live",
+      "day_change_pct": -0.32,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 27,
@@ -665,7 +771,12 @@
       "dist_dma50_pct": 3.856209648527731,
       "vol_252d_pct": 39.184733489015,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 2180.0,
+      "price_source": "groww_live",
+      "day_change_pct": -4.72,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 28,
@@ -694,7 +805,12 @@
       "dist_dma50_pct": -0.34717128746760695,
       "vol_252d_pct": 27.543008634067156,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 122.28,
+      "price_source": "groww_live",
+      "day_change_pct": -1.17,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 29,
@@ -723,7 +839,12 @@
       "dist_dma50_pct": 12.304423390395058,
       "vol_252d_pct": 24.808435668636285,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 12929.0,
+      "price_source": "groww_live",
+      "day_change_pct": 0.33,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 30,
@@ -752,7 +873,12 @@
       "dist_dma50_pct": 0.24820886906484763,
       "vol_252d_pct": 24.375320639465034,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 1309.4,
+      "price_source": "groww_live",
+      "day_change_pct": 0.17,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 31,
@@ -781,7 +907,12 @@
       "dist_dma50_pct": -2.560261727235802,
       "vol_252d_pct": 27.89026616479134,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 5230.0,
+      "price_source": "groww_live",
+      "day_change_pct": -0.38,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 32,
@@ -810,7 +941,12 @@
       "dist_dma50_pct": 9.535358517970426,
       "vol_252d_pct": 39.15175256609339,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 239.82,
+      "price_source": "groww_live",
+      "day_change_pct": -1.18,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 33,
@@ -839,7 +975,12 @@
       "dist_dma50_pct": 14.149983585413285,
       "vol_252d_pct": 37.62306783117057,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 1123.1,
+      "price_source": "groww_live",
+      "day_change_pct": -1.95,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 34,
@@ -868,7 +1009,12 @@
       "dist_dma50_pct": 22.424704090003523,
       "vol_252d_pct": 50.41875192354166,
       "data_completeness_pct": 100.0,
-      "red_flags": "HIGH_UNCERTAINTY"
+      "red_flags": "HIGH_UNCERTAINTY",
+      "eod_close": 208.93,
+      "price_source": "groww_live",
+      "day_change_pct": 0.72,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 36,
@@ -897,7 +1043,12 @@
       "dist_dma50_pct": 5.557133390135371,
       "vol_252d_pct": 29.42417143309234,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 1694.8,
+      "price_source": "groww_live",
+      "day_change_pct": -0.15,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 38,
@@ -926,7 +1077,12 @@
       "dist_dma50_pct": 8.086912906971255,
       "vol_252d_pct": 39.23993921460815,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 7801.0,
+      "price_source": "groww_live",
+      "day_change_pct": -1.3,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 39,
@@ -955,7 +1111,12 @@
       "dist_dma50_pct": 10.378303125383926,
       "vol_252d_pct": 36.98888013479979,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 204.28,
+      "price_source": "groww_live",
+      "day_change_pct": 3.19,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 40,
@@ -984,7 +1145,12 @@
       "dist_dma50_pct": 6.7385931027484025,
       "vol_252d_pct": 38.01908322630091,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 4543.8,
+      "price_source": "groww_live",
+      "day_change_pct": -3.2,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 41,
@@ -1013,7 +1179,12 @@
       "dist_dma50_pct": 13.304289861848684,
       "vol_252d_pct": 51.56893449351808,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 717.3,
+      "price_source": "groww_live",
+      "day_change_pct": 0.2,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 42,
@@ -1042,7 +1213,12 @@
       "dist_dma50_pct": -1.511616618701206,
       "vol_252d_pct": 29.329450117066163,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 1258.0,
+      "price_source": "groww_live",
+      "day_change_pct": -0.13,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 43,
@@ -1071,7 +1247,12 @@
       "dist_dma50_pct": 14.908533708521876,
       "vol_252d_pct": 33.0669042746525,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 815.9,
+      "price_source": "groww_live",
+      "day_change_pct": 0.18,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 44,
@@ -1100,7 +1281,12 @@
       "dist_dma50_pct": 11.694849643058758,
       "vol_252d_pct": 49.326690853343564,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 4835.9,
+      "price_source": "groww_live",
+      "day_change_pct": 3.18,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 46,
@@ -1129,7 +1315,12 @@
       "dist_dma50_pct": 18.49085963536563,
       "vol_252d_pct": 50.748539650651615,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 3868.3,
+      "price_source": "groww_live",
+      "day_change_pct": 0.37,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 47,
@@ -1158,7 +1349,12 @@
       "dist_dma50_pct": 4.330793231267838,
       "vol_252d_pct": 29.371548002157688,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 142.49,
+      "price_source": "groww_live",
+      "day_change_pct": -0.09,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 48,
@@ -1187,7 +1383,12 @@
       "dist_dma50_pct": -1.4233739494323716,
       "vol_252d_pct": 24.76985805123929,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 11797.0,
+      "price_source": "groww_live",
+      "day_change_pct": -1.11,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 49,
@@ -1216,7 +1417,12 @@
       "dist_dma50_pct": 13.033109994588866,
       "vol_252d_pct": 48.16228046289557,
       "data_completeness_pct": 100.0,
-      "red_flags": "HIGH_UNCERTAINTY"
+      "red_flags": "HIGH_UNCERTAINTY",
+      "eod_close": 183.31,
+      "price_source": "groww_live",
+      "day_change_pct": -1.52,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 50,
@@ -1245,7 +1451,12 @@
       "dist_dma50_pct": -3.4371081313122054,
       "vol_252d_pct": 31.44271771084353,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 1797.3,
+      "price_source": "groww_live",
+      "day_change_pct": -1.46,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 51,
@@ -1274,7 +1485,12 @@
       "dist_dma50_pct": 6.378186482613413,
       "vol_252d_pct": 32.86137263668446,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 719.0,
+      "price_source": "groww_live",
+      "day_change_pct": 0.15,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 52,
@@ -1303,7 +1519,12 @@
       "dist_dma50_pct": 19.199353151384013,
       "vol_252d_pct": 33.9436302028647,
       "data_completeness_pct": 100.0,
-      "red_flags": "EXTREME_PE"
+      "red_flags": "EXTREME_PE",
+      "eod_close": 2916.0,
+      "price_source": "groww_live",
+      "day_change_pct": 1.2,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 53,
@@ -1332,7 +1553,12 @@
       "dist_dma50_pct": 14.298327937493415,
       "vol_252d_pct": 27.799165184280223,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 4116.5,
+      "price_source": "groww_live",
+      "day_change_pct": -0.91,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 54,
@@ -1361,7 +1587,12 @@
       "dist_dma50_pct": 1.07365792759051,
       "vol_252d_pct": 38.96182844237012,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 6072.0,
+      "price_source": "groww_live",
+      "day_change_pct": 0.2,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 57,
@@ -1390,7 +1621,12 @@
       "dist_dma50_pct": 6.288559091848112,
       "vol_252d_pct": 27.96070066603054,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 8335.0,
+      "price_source": "groww_live",
+      "day_change_pct": -0.82,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 59,
@@ -1419,7 +1655,12 @@
       "dist_dma50_pct": 5.141835128536165,
       "vol_252d_pct": 34.625932169822065,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 3362.1,
+      "price_source": "groww_live",
+      "day_change_pct": 0.2,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 60,
@@ -1448,7 +1689,12 @@
       "dist_dma50_pct": 13.376850873346214,
       "vol_252d_pct": 40.83840899977078,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 1892.5,
+      "price_source": "groww_live",
+      "day_change_pct": 4.99,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 61,
@@ -1477,7 +1723,12 @@
       "dist_dma50_pct": -1.5453430855782435,
       "vol_252d_pct": 31.23856787314565,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 2474.9,
+      "price_source": "groww_live",
+      "day_change_pct": -1.0,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 63,
@@ -1506,7 +1757,12 @@
       "dist_dma50_pct": -0.8002013139174369,
       "vol_252d_pct": 43.0190398219266,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 1844.9,
+      "price_source": "groww_live",
+      "day_change_pct": -2.19,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 64,
@@ -1535,7 +1791,12 @@
       "dist_dma50_pct": 14.81683427226863,
       "vol_252d_pct": 45.8684953205023,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 4540.0,
+      "price_source": "groww_live",
+      "day_change_pct": 0.33,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 66,
@@ -1564,7 +1825,12 @@
       "dist_dma50_pct": 7.324799291216677,
       "vol_252d_pct": 26.427102115775234,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 1928.5,
+      "price_source": "groww_live",
+      "day_change_pct": -0.49,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 67,
@@ -1593,7 +1859,12 @@
       "dist_dma50_pct": 0.9161352117722732,
       "vol_252d_pct": 49.50044542148826,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 292.9,
+      "price_source": "groww_live",
+      "day_change_pct": -2.51,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 69,
@@ -1622,7 +1893,12 @@
       "dist_dma50_pct": -1.6941410953784763,
       "vol_252d_pct": 26.86797382369243,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 160.99,
+      "price_source": "groww_live",
+      "day_change_pct": 0.39,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 71,
@@ -1651,7 +1927,12 @@
       "dist_dma50_pct": 8.091964795448625,
       "vol_252d_pct": 25.79441904084551,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 1310.2,
+      "price_source": "groww_live",
+      "day_change_pct": -1.6,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 73,
@@ -1680,7 +1961,12 @@
       "dist_dma50_pct": 7.578654051777178,
       "vol_252d_pct": 41.505521898567316,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 3320.2,
+      "price_source": "groww_live",
+      "day_change_pct": -1.8,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 74,
@@ -1709,7 +1995,12 @@
       "dist_dma50_pct": 9.41878376842007,
       "vol_252d_pct": 29.38338528906666,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 294.5,
+      "price_source": "groww_live",
+      "day_change_pct": -0.07,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 75,
@@ -1738,7 +2029,12 @@
       "dist_dma50_pct": 10.862110953753579,
       "vol_252d_pct": 34.8394325133385,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 2613.0,
+      "price_source": "groww_live",
+      "day_change_pct": 0.47,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 76,
@@ -1767,7 +2063,12 @@
       "dist_dma50_pct": -4.074115528241029,
       "vol_252d_pct": 44.734980891808554,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 565.65,
+      "price_source": "groww_live",
+      "day_change_pct": -3.27,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 79,
@@ -1796,7 +2097,12 @@
       "dist_dma50_pct": 5.119779132410596,
       "vol_252d_pct": 28.52644602805117,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 3442.0,
+      "price_source": "groww_live",
+      "day_change_pct": -1.79,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 80,
@@ -1825,7 +2131,12 @@
       "dist_dma50_pct": 5.956411465628686,
       "vol_252d_pct": 37.65559893511632,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 451.6,
+      "price_source": "groww_live",
+      "day_change_pct": -0.2,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 82,
@@ -1854,7 +2165,12 @@
       "dist_dma50_pct": 5.1674083694635,
       "vol_252d_pct": 28.20827117111655,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 440.5,
+      "price_source": "groww_live",
+      "day_change_pct": 0.2,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 83,
@@ -1883,7 +2199,12 @@
       "dist_dma50_pct": -2.254321074220811,
       "vol_252d_pct": 32.43623054929875,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 1394.0,
+      "price_source": "groww_live",
+      "day_change_pct": -2.18,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 85,
@@ -1912,7 +2233,12 @@
       "dist_dma50_pct": 13.86323933117044,
       "vol_252d_pct": 55.74927165542116,
       "data_completeness_pct": 100.0,
-      "red_flags": "HIGH_UNCERTAINTY"
+      "red_flags": "HIGH_UNCERTAINTY",
+      "eod_close": 1496.5,
+      "price_source": "groww_live",
+      "day_change_pct": -3.03,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 86,
@@ -1941,7 +2267,12 @@
       "dist_dma50_pct": 15.308177544791812,
       "vol_252d_pct": 35.216385357693035,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 539.5,
+      "price_source": "groww_live",
+      "day_change_pct": 1.13,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 87,
@@ -1970,7 +2301,12 @@
       "dist_dma50_pct": -2.8394720352720726,
       "vol_252d_pct": 22.93133543872692,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 383.0,
+      "price_source": "groww_live",
+      "day_change_pct": 0.16,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 88,
@@ -1999,7 +2335,12 @@
       "dist_dma50_pct": 0.3100223844452188,
       "vol_252d_pct": 28.268464291108273,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 919.55,
+      "price_source": "groww_live",
+      "day_change_pct": 0.2,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 89,
@@ -2028,7 +2369,12 @@
       "dist_dma50_pct": 6.451880388426101,
       "vol_252d_pct": 21.6620150901952,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 950.0,
+      "price_source": "groww_live",
+      "day_change_pct": -1.16,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 91,
@@ -2057,7 +2403,12 @@
       "dist_dma50_pct": 3.987304032513861,
       "vol_252d_pct": 32.90548228417132,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 2235.7,
+      "price_source": "groww_live",
+      "day_change_pct": -2.22,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 93,
@@ -2086,7 +2437,12 @@
       "dist_dma50_pct": 5.245945889827852,
       "vol_252d_pct": 35.27798158572401,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 162.2,
+      "price_source": "groww_live",
+      "day_change_pct": -1.58,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 97,
@@ -2115,7 +2471,12 @@
       "dist_dma50_pct": -1.9273520656561738,
       "vol_252d_pct": 26.76626943414805,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 180.61,
+      "price_source": "groww_live",
+      "day_change_pct": -1.14,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 98,
@@ -2144,7 +2505,12 @@
       "dist_dma50_pct": -5.851214506298885,
       "vol_252d_pct": 32.595393708244806,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 1083.5,
+      "price_source": "groww_live",
+      "day_change_pct": -2.03,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 100,
@@ -2173,7 +2539,12 @@
       "dist_dma50_pct": 19.946391306742495,
       "vol_252d_pct": 32.27743387128484,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 1176.0,
+      "price_source": "groww_live",
+      "day_change_pct": -1.91,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 102,
@@ -2202,7 +2573,12 @@
       "dist_dma50_pct": 5.752118775901316,
       "vol_252d_pct": 30.386298272547148,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 339.9,
+      "price_source": "groww_live",
+      "day_change_pct": 0.16,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 103,
@@ -2231,7 +2607,12 @@
       "dist_dma50_pct": 2.2113521644578915,
       "vol_252d_pct": 29.321691996736448,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 844.6,
+      "price_source": "groww_live",
+      "day_change_pct": -2.05,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 106,
@@ -2260,7 +2641,12 @@
       "dist_dma50_pct": 2.414700463200248,
       "vol_252d_pct": 32.060829679779474,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 1075.0,
+      "price_source": "groww_live",
+      "day_change_pct": -1.1,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 110,
@@ -2289,7 +2675,12 @@
       "dist_dma50_pct": 2.805751425484071,
       "vol_252d_pct": 29.209184171218798,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 5775.0,
+      "price_source": "groww_live",
+      "day_change_pct": 0.65,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 111,
@@ -2318,7 +2709,12 @@
       "dist_dma50_pct": 1.2039823767065139,
       "vol_252d_pct": 25.385396543524337,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 880.0,
+      "price_source": "groww_live",
+      "day_change_pct": -0.56,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 112,
@@ -2347,7 +2743,12 @@
       "dist_dma50_pct": -2.119203764444977,
       "vol_252d_pct": 36.558417535038615,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 196.44,
+      "price_source": "groww_live",
+      "day_change_pct": -0.16,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 113,
@@ -2376,7 +2777,12 @@
       "dist_dma50_pct": -1.0879505947834822,
       "vol_252d_pct": 34.323757127681716,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 6035.0,
+      "price_source": "groww_live",
+      "day_change_pct": -3.13,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 115,
@@ -2405,7 +2811,12 @@
       "dist_dma50_pct": 4.5473612374302474,
       "vol_252d_pct": 22.149361877571113,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 1630.0,
+      "price_source": "groww_live",
+      "day_change_pct": -0.13,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 116,
@@ -2434,7 +2845,12 @@
       "dist_dma50_pct": -3.2276667287713057,
       "vol_252d_pct": 31.26593715455448,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 872.6,
+      "price_source": "groww_live",
+      "day_change_pct": -0.27,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 117,
@@ -2463,7 +2879,12 @@
       "dist_dma50_pct": 4.908869580755404,
       "vol_252d_pct": 27.600816032750114,
       "data_completeness_pct": 100.0,
-      "red_flags": "EXTREME_PE"
+      "red_flags": "EXTREME_PE",
+      "eod_close": 375.75,
+      "price_source": "groww_live",
+      "day_change_pct": -0.53,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 118,
@@ -2492,7 +2913,12 @@
       "dist_dma50_pct": 12.501937742405932,
       "vol_252d_pct": 53.65154596848266,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 747.5,
+      "price_source": "groww_live",
+      "day_change_pct": -0.32,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 120,
@@ -2521,7 +2947,12 @@
       "dist_dma50_pct": 7.760614847619096,
       "vol_252d_pct": 32.992197460537525,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 7570.0,
+      "price_source": "groww_live",
+      "day_change_pct": -0.04,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 121,
@@ -2550,7 +2981,12 @@
       "dist_dma50_pct": -4.636907483053387,
       "vol_252d_pct": 21.87570395758069,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 1940.0,
+      "price_source": "groww_live",
+      "day_change_pct": -2.51,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 125,
@@ -2579,7 +3015,12 @@
       "dist_dma50_pct": 5.703180958867127,
       "vol_252d_pct": 37.17014366576089,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 450.1,
+      "price_source": "groww_live",
+      "day_change_pct": -0.13,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 127,
@@ -2608,7 +3049,12 @@
       "dist_dma50_pct": 2.0646683165931767,
       "vol_252d_pct": 30.03404506269919,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 572.0,
+      "price_source": "groww_live",
+      "day_change_pct": 5.83,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 129,
@@ -2637,7 +3083,12 @@
       "dist_dma50_pct": 4.011202714051509,
       "vol_252d_pct": 21.01038110857918,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 2122.8,
+      "price_source": "groww_live",
+      "day_change_pct": -1.42,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 130,
@@ -2666,7 +3117,12 @@
       "dist_dma50_pct": 1.184763832423097,
       "vol_252d_pct": 46.17885830649003,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 173.97,
+      "price_source": "groww_live",
+      "day_change_pct": -0.68,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 131,
@@ -2695,7 +3151,12 @@
       "dist_dma50_pct": 0.18367830620951153,
       "vol_252d_pct": 30.93820711603855,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 405.8,
+      "price_source": "groww_live",
+      "day_change_pct": 1.53,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 132,
@@ -2724,7 +3185,12 @@
       "dist_dma50_pct": 6.203285979150297,
       "vol_252d_pct": 31.207593190339583,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 347.7,
+      "price_source": "groww_live",
+      "day_change_pct": -1.0,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 133,
@@ -2753,7 +3219,12 @@
       "dist_dma50_pct": -4.896031217534047,
       "vol_252d_pct": 28.660088457521375,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 159.1,
+      "price_source": "groww_live",
+      "day_change_pct": 0.21,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 134,
@@ -2782,7 +3253,12 @@
       "dist_dma50_pct": 11.847408364544165,
       "vol_252d_pct": 28.330716053584343,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 926.65,
+      "price_source": "groww_live",
+      "day_change_pct": -1.24,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 137,
@@ -2811,7 +3287,12 @@
       "dist_dma50_pct": -0.10971408245739056,
       "vol_252d_pct": 25.01838420373656,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 1662.5,
+      "price_source": "groww_live",
+      "day_change_pct": -0.12,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 138,
@@ -2840,7 +3321,12 @@
       "dist_dma50_pct": 2.013795712335198,
       "vol_252d_pct": 30.43379311608934,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 1725.9,
+      "price_source": "groww_live",
+      "day_change_pct": 0.59,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 141,
@@ -2869,7 +3355,12 @@
       "dist_dma50_pct": 18.818871744611165,
       "vol_252d_pct": 37.43819677967603,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 1474.2,
+      "price_source": "groww_live",
+      "day_change_pct": -3.21,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 145,
@@ -2898,7 +3389,12 @@
       "dist_dma50_pct": 0.38253979096933843,
       "vol_252d_pct": 21.585528873758456,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 7347.5,
+      "price_source": "groww_live",
+      "day_change_pct": -0.46,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     },
     {
       "rank": 146,
@@ -2927,7 +3423,15 @@
       "dist_dma50_pct": -0.6138555977784343,
       "vol_252d_pct": 20.05376161680778,
       "data_completeness_pct": 100.0,
-      "red_flags": "NONE"
+      "red_flags": "NONE",
+      "eod_close": 316.2,
+      "price_source": "groww_live",
+      "day_change_pct": -1.0,
+      "eod_signal": "BUY",
+      "live_signal_changed": false
     }
-  ]
+  ],
+  "eod_updated_at": "2026-12-24 13:05 UTC",
+  "live_updated_at": "2026-12-25 09:16 IST",
+  "price_source": "groww_live"
 }
