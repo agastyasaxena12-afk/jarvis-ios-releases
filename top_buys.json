@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 09:41 UTC",
+  "updated_at": "2026-12-25 09:57 UTC",
   "total_stocks": 2509,
   "regime": {
     "label": "BULL",
@@ -3432,6 +3432,6 @@
     }
   ],
   "eod_updated_at": "2026-12-24 13:05 UTC",
-  "live_updated_at": "2026-12-25 15:11 IST",
+  "live_updated_at": "2026-12-25 15:27 IST",
   "price_source": "groww_live"
 }
